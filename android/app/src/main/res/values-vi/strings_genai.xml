@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generative AI settings (ui/settings/GenAIScreens.kt). -->
+<resources>
+    <string name="genai_title">AI tạo sinh</string>
+    <string name="genai_intro">Mô hình ngôn ngữ mô tả những gì camera đã thấy và trả lời câu hỏi trong Trò chuyện.</string>
+    <string name="genai_providers">Nhà cung cấp</string>
+    <string name="genai_add_provider">Thêm nhà cung cấp</string>
+    <string name="genai_no_provider">Chưa thiết lập nhà cung cấp.</string>
+    <string name="genai_object_descriptions">Mô tả đối tượng</string>
+    <string name="genai_describe_objects">Mô tả các đối tượng</string>
+    <string name="genai_objects">Đối tượng</string>
+    <string name="genai_none_selected">Không chọn gì: mọi đối tượng.</string>
+    <string name="genai_prompt">Câu lệnh</string>
+    <string name="genai_prompt_default">Câu lệnh của Frigate</string>
+    <string name="genai_prompt_for">Câu lệnh cho %1$s</string>
+    <string name="genai_prompt_above">Câu lệnh ở trên</string>
+    <string name="genai_review_summaries">Tóm tắt mục xem lại</string>
+    <string name="genai_summarize_reviews">Tóm tắt các mục xem lại</string>
+    <string name="genai_alerts">Cảnh báo</string>
+    <string name="genai_detections">Phát hiện</string>
+    <string name="genai_review_footer">Cả hai dùng nhà cung cấp có vai trò Mô tả.</string>
+    <string name="genai_new_provider">Nhà cung cấp mới</string>
+    <string name="genai_name">Tên</string>
+    <string name="genai_provider">Nhà cung cấp</string>
+    <string name="genai_api_key">Khóa API</string>
+    <string name="genai_saved">Đã lưu</string>
+    <string name="genai_base_url">URL gốc</string>
+    <string name="genai_model">Mô hình</string>
+    <string name="genai_get_models">Lấy danh sách mô hình</string>
+    <string name="genai_models_note">↻ hỏi nhà cung cấp xem có những mô hình nào. Bạn luôn có thể tự nhập tên.</string>
+    <string name="genai_models">Mô hình</string>
+    <string name="genai_roles">Vai trò</string>
+    <string name="genai_role_embeddings">Nhúng</string>
+    <string name="genai_role_descriptions">Mô tả</string>
+    <string name="genai_role_chat">Trò chuyện</string>
+    <string name="genai_role_transcribe">Phiên âm</string>
+    <string name="genai_roles_note">Vai trò Mô tả viết mô tả đối tượng và tóm tắt mục xem lại, Trò chuyện trả lời trong Trò chuyện. Mỗi vai trò thuộc về một nhà cung cấp.</string>
+    <string name="genai_role_with">%1$s thuộc %2$s</string>
+    <string name="genai_advanced">Nâng cao</string>
+    <string name="genai_provider_options">Tùy chọn nhà cung cấp</string>
+    <string name="genai_runtime_options">Tùy chọn khi chạy</string>
+    <string name="genai_options_note">Mỗi dòng một tùy chọn, dạng khóa: giá trị. Tùy chọn nhà cung cấp được gửi tới máy khách của nhà cung cấp, tùy chọn khi chạy được gửi kèm mỗi yêu cầu.</string>
+    <string name="genai_delete_provider">Xóa nhà cung cấp</string>
+    <string name="genai_delete_title">Xóa %1$s?</string>
+    <string name="genai_delete_message">Những gì dùng các vai trò của nó sẽ ngừng hoạt động cho đến khi nhà cung cấp khác đảm nhận.</string>
+    <string name="genai_name_pattern">Chỉ dùng chữ cái, chữ số, dấu gạch nối và gạch dưới (không có dấu cách)</string>
+    <string name="genai_name_taken">Đã có nhà cung cấp tên %1$s.</string>
+    <string name="genai_choose_model">Chọn một mô hình.</string>
+    <string name="genai_options_format">Viết mỗi tùy chọn trên một dòng riêng, dạng khóa: giá trị.</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_new">Cuộc trò chuyện mới</string>
+    <string name="chat_unavailable">Trò chuyện không khả dụng</string>
+    <string name="chat_unavailable_message">Hãy cấu hình một nhà cung cấp GenAI có vai trò trò chuyện trong Frigate để đặt câu hỏi về các camera của bạn.</string>
+    <string name="chat_ask">Hỏi</string>
+    <string name="chat_asking">Đang hỏi %1$s, máy chủ có tính năng trò chuyện.</string>
+    <string name="chat_intro_title">Hỏi về các camera của bạn</string>
+    <string name="chat_intro_message">Trợ lý AI của Frigate xem các sự kiện, camera và bản ghi của bạn để trả lời.</string>
+    <string name="chat_suggest_events">Hiện các sự kiện gần đây</string>
+    <string name="chat_suggest_status">Hiện trạng thái camera</string>
+    <string name="chat_suggest_away">Có chuyện gì xảy ra khi tôi đi vắng?</string>
+    <string name="chat_thinking">Đang suy nghĩ…</string>
+    <string name="chat_placeholder">Đặt câu hỏi…</string>
+    <string name="chat_stop">Dừng</string>
+    <string name="chat_send">Gửi</string>
+    <string name="chat_used">Đã dùng %1$s</string>
+    <string name="chat_something_wrong">Đã xảy ra lỗi</string>
+    <string name="chat_approve_title">Phê duyệt %1$s?</string>
+    <string name="chat_approve_message">Thao tác này sẽ thay đổi dữ liệu trong Frigate. Hãy xem kỹ chi tiết trước khi phê duyệt.</string>
+    <string name="chat_approve">Phê duyệt</string>
+    <string name="chat_reject">Từ chối</string>
+    <string name="chat_approved">Đã phê duyệt</string>
+    <string name="chat_rejected">Đã từ chối</string>
+    <string name="chat_pending_placeholder">Phê duyệt hoặc từ chối thao tác đang chờ để tiếp tục</string>
+    <string name="chat_attachment_label">%1$s trên %2$s</string>
+    <string name="chat_remove_attachment">Gỡ tệp đính kèm</string>
+    <string name="chat_open_in_explore">Mở trong Khám phá</string>
+    <string name="chat_reply_similar">Tìm lần xuất hiện tương tự</string>
+    <string name="chat_reply_similar_text">Tìm những lần xuất hiện tương tự.</string>
+    <string name="chat_reply_more">Cho tôi biết thêm về cái này</string>
+    <string name="chat_reply_more_text">Cho tôi biết thêm về cái này.</string>
+    <string name="chat_reply_when">Nó còn xuất hiện khi nào?</string>
+    <string name="chat_reply_when_text">Cái này còn xuất hiện khi nào?</string>
+</resources>

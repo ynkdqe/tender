@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_servers_online">%1$d / %2$d trực tuyến</string>
+    <string name="tv_recent_alerts">Cảnh báo gần đây</string>
+    <string name="tv_details">Chi tiết</string>
+    <string name="tv_alert">Cảnh báo</string>
+    <string name="tv_detection">Phát hiện</string>
+    <string name="tv_review_hint">OK để phát · giữ OK để xem thêm</string>
+    <string name="tv_filter">Lọc</string>
+    <string name="tv_day">Ngày</string>
+    <string name="tv_playback_hint">◀ ▶ 10 giây · giữ để tua nhanh hơn</string>
+    <string name="tv_motion_hint">◀ ▶ 1 phút · OK để phát · ▲ camera</string>
+    <string name="tv_explore_hint">OK để mở · giữ OK để xem thêm</string>
+    <string name="tv_show_all">Hiện tất cả</string>
+    <string name="tv_about">Giới thiệu</string>
+</resources>

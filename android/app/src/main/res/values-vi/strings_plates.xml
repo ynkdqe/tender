@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plates_section">Biển số</string>
+    <string name="plates_known">Biển số đã biết</string>
+    <string name="plates_rules">Quy tắc thay thế</string>
+    <string name="plates_known_intro">Đặt tên cho biển số: Frigate hiển thị tên cùng chiếc xe trong Xem lại và Khám phá. Biển số cũng có thể là biểu thức chính quy.</string>
+    <string name="plates_rules_intro">Frigate áp dụng lần lượt các quy tắc này cho mọi biển số nó đọc, trước khi so sánh với các biển số đã biết. Mẫu là biểu thức chính quy; ví dụ mẫu O thay bằng 0 sẽ đọc mọi chữ O thành số không.</string>
+    <string name="plates_known_none">Chưa có biển số đã biết.</string>
+    <string name="plates_rules_none">Chưa có quy tắc thay thế.</string>
+    <string name="plates_name_placeholder">Tên, ví dụ: Xe của tôi</string>
+    <string name="plates_plate">Biển số hoặc biểu thức chính quy</string>
+    <string name="plates_recognized">Biển số được nhận dạng</string>
+    <string name="plates_add_plate">Thêm biển số</string>
+    <string name="plates_remove_plate">Gỡ %1$s</string>
+    <string name="plates_add_name">Thêm tên</string>
+    <string name="plates_pattern">Mẫu</string>
+    <string name="plates_replace_with">Thay bằng</string>
+    <string name="plates_add_rule">Thêm quy tắc</string>
+</resources>

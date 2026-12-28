@@ -32,6 +32,12 @@
             "state": "translated",
             "value": "Tender"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tender"
+          }
         }
       }
     },
@@ -64,6 +70,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tender"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Tender"
@@ -102,6 +114,12 @@
             "state": "translated",
             "value": "Tender ищет серверы Frigate NVR в вашей локальной сети и подключается к ним."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tender tìm các máy chủ Frigate NVR trong mạng nội bộ của bạn và kết nối với chúng."
+          }
         }
       }
     },
@@ -135,6 +153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Говорите через камеры с динамиком."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nói chuyện qua các camera có loa."
           }
         }
       }
@@ -170,6 +194,12 @@
             "state": "translated",
             "value": "Сохраняйте снимки и видеоклипы с камер в медиатеку."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu ảnh chụp nhanh và clip video của camera vào thư viện ảnh của bạn."
+          }
         }
       }
     },
@@ -203,6 +233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Разблокируйте Tender с помощью Face ID, когда включена блокировка приложения."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở khóa Tender bằng Face ID khi khóa ứng dụng đang bật."
           }
         }
       }

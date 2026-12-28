@@ -24,10 +24,10 @@ most often come back on.
 - **Follow Frigate.** Use the names, flows and API calls of Frigate's own web UI. Features only
   show on servers that have them, and only to the roles Frigate shows them to (admins, viewers).
   Older Frigate versions must keep working.
-- **Text in English, with Dutch, German, Hungarian and Russian.** Strings are English in the code. The
+- **Text in English, with Dutch, German, Hungarian, Russian and Vietnamese.** Strings are English in the code. The
   translations go in `ios/Frigate/Localizable.xcstrings` and in
-  `android/app/src/main/res/values-nl`, `values-de`, `values-hu` and `values-ru`. German uses "du",
-  Hungarian the informal "te", Russian the formal "вы"; all use Frigate's own terms in that language.
+  `android/app/src/main/res/values-nl`, `values-de`, `values-hu`, `values-ru` and `values-vi`.
+  German uses "du", Hungarian the informal "te", Russian the formal "вы", Vietnamese "bạn"; all use Frigate's own terms in that language.
 - **Only translating?** Use [Weblate](https://hosted.weblate.org/engage/tender-for-frigate/) for the
   Android app; no pull request needed. A new language also has to be switched on in
   `android/app/build.gradle.kts` and `android/app/src/main/res/xml/locales_config.xml`; the

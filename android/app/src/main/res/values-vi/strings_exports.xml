@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="exports_export">Xuất</string>
+    <string name="exports_case">Trường hợp</string>
+    <string name="exports_cases">Trường hợp</string>
+    <string name="exports_not_in_case">Không thuộc trường hợp nào</string>
+    <string name="exports_none">Không có bản xuất</string>
+    <string name="exports_none_message">Các clip bạn xuất trong Frigate, hoặc lưu vào Frigate khi phát lại, sẽ hiện ở đây.</string>
+    <string name="exports_none_in_case">Không có bản xuất trong trường hợp này</string>
+    <string name="exports_none_in_case_message">Nhấn giữ một bản xuất để chuyển vào trường hợp này.</string>
+    <string name="exports_exporting">Đang xuất…</string>
+    <string name="exports_rename_export">Đổi tên bản xuất</string>
+    <string name="exports_name">Tên</string>
+    <string name="exports_delete_title">Xóa bản xuất này?</string>
+    <string name="exports_delete_message">Video sẽ bị xóa khỏi máy chủ Frigate.</string>
+    <string name="exports_new_case">Trường hợp mới</string>
+    <string name="exports_new_case_ellipsis">Trường hợp mới…</string>
+    <string name="exports_new_case_on">Trường hợp mới trên</string>
+    <string name="exports_case_name">Tên trường hợp</string>
+    <string name="exports_goes_into_it">%1$s sẽ được đưa vào đó.</string>
+    <string name="exports_the_export">Bản xuất</string>
+    <string name="exports_create">Tạo</string>
+    <string name="exports_rename_case">Đổi tên trường hợp</string>
+    <string name="exports_delete_case">Xóa trường hợp</string>
+    <string name="exports_delete_case_title">Xóa trường hợp này?</string>
+    <string name="exports_delete_case_only">Chỉ xóa trường hợp</string>
+    <string name="exports_delete_case_and_exports">Xóa trường hợp và bản xuất</string>
+    <string name="exports_case_empty">Trường hợp này trống.</string>
+    <plurals name="exports_case_keeps">
+        <item quantity="other">%1$d bản xuất trong đó vẫn còn ngoài trường hợp, trừ khi bạn xóa luôn.</item>
+    </plurals>
+    <plurals name="exports_n_exports">
+        <item quantity="other">%1$d bản xuất</item>
+    </plurals>
+    <string name="exports_more_options">Tùy chọn khác</string>
+    <string name="exports_move_to_case">Chuyển vào trường hợp</string>
+    <string name="exports_remove_from_case">Đưa ra khỏi trường hợp</string>
+    <string name="exports_something_wrong">Đã xảy ra lỗi</string>
+    <string name="exports_share">Chia sẻ</string>
+    <string name="exports_delete_export">Xóa bản xuất</string>
+    <string name="exports_preparing">Đang chuẩn bị clip…</string>
+    <string name="exports_downloading">Đang tải xuống…</string>
+    <string name="exports_saved">Đã lưu vào Phim</string>
+    <string name="exports_save_to_device">Lưu vào thiết bị</string>
+    <string name="exports_play">Phát</string>
+    <string name="exports_pause">Tạm dừng</string>
+    <string name="exports_not_found">Bản xuất này không còn trên máy chủ.</string>
+    <string name="exports_could_not_load">Không thể tải bản xuất</string>
+</resources>

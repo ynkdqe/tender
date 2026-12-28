@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Push notifications through the Tender relay -->
+    <string name="push_notifications">Thông báo đẩy</string>
+    <string name="push_subtitle">Thông báo của Frigate trên thiết bị này</string>
+    <string name="push_intro">Frigate gửi thông báo qua máy chủ chuyển tiếp tới Google, được mã hóa cho thiết bị này.</string>
+    <string name="push_unavailable">Thông báo đẩy không khả dụng trong phiên bản ứng dụng này.</string>
+    <string name="push_servers">Máy chủ</string>
+    <string name="push_sound">Âm thanh</string>
+    <string name="sound_default">Mặc định</string>
+    <string name="sound_soft">Nhẹ</string>
+    <string name="sound_chime">Chuông ngân</string>
+    <string name="sound_doorbell">Chuông cửa</string>
+    <string name="sound_ping">Ping</string>
+    <string name="sound_pulse">Nhịp</string>
+    <string name="sound_siren">Còi báo động</string>
+    <string name="sound_none">Không có âm thanh</string>
+    <string name="push_server_offline">Máy chủ đang ngoại tuyến.</string>
+    <string name="push_denied">Thông báo của Tender đang tắt trong cài đặt hệ thống.</string>
+    <string name="push_no_token">Google không cấp địa chỉ đẩy cho thiết bị này. Thông báo đẩy cần Dịch vụ Google Play.</string>
+    <string name="push_frigate_off">Trước tiên hãy bật thông báo trong cài đặt của Frigate.</string>
+    <string name="push_no_email">Frigate chỉ gửi thông báo khi có địa chỉ email trong cài đặt thông báo.</string>
+    <string name="push_relay_error">Máy chủ chuyển tiếp trả về %1$d%2$s.</string>
+    <string name="push_restart_note">Frigate sẽ gửi thông báo tới thiết bị này sau khi khởi động lại.</string>
+    <string name="push_send_test">Gửi thông báo thử</string>
+    <string name="push_notification_email">Email thông báo</string>
+    <string name="push_email_required">Frigate cần một địa chỉ email trước khi gửi thông báo, nhưng không bao giờ gửi thư tới đó, nên bạn có thể giữ địa chỉ này. Tender chỉ lưu nó trong cài đặt của Frigate.</string>
+    <string name="push_also_turn_on">Tender cũng bật thông báo trong Frigate cho tất cả camera.</string>
+    <string name="push_turn_on_question">Bật thông báo trong Frigate?</string>
+    <string name="push_turn_on_message">Thông báo đang tắt trong Frigate. Tender sẽ bật cho tất cả camera; bạn có thể tắt riêng từng camera trong cài đặt của máy chủ.</string>
+    <string name="push_turn_on">Bật</string>
+    <string name="push_invalid_email">Nhập địa chỉ email hợp lệ.</string>
+    <string name="push_fallback">Thông báo mới từ Frigate</string>
+    <string name="push_channel">Thông báo từ Frigate</string>
+    <string name="push_pause_30_minutes">Tạm dừng 30 phút</string>
+    <string name="push_pause_1_hour">Tạm dừng 1 giờ</string>
+    <string name="push_paused_until">Đã tạm dừng thông báo đến %1$s</string>
+    <string name="push_pause_failed">Không thể tạm dừng thông báo: %1$s</string>
+    <string name="push_reviewed_failed">Không thể đánh dấu là đã xem xét: %1$s</string>
+    <string name="push_pause_no_server">Máy chủ không còn trong Tender.</string>
+    <string name="push_pause_no_answer">Frigate chưa xác nhận việc tạm dừng.</string>
+</resources>

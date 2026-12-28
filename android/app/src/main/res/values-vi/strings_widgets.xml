@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home screen widgets -->
+    <string name="widget_camera">Camera</string>
+    <string name="widget_cameras">Camera</string>
+    <string name="widget_review">Xem lại</string>
+    <string name="widget_latest_alert">Cảnh báo mới nhất</string>
+    <string name="widget_alerts">Cảnh báo</string>
+    <string name="widget_detections">Phát hiện</string>
+    <string name="widget_alert">Cảnh báo</string>
+    <string name="widget_unreviewed">Chưa xem xét</string>
+    <string name="widget_no_alerts">Không có cảnh báo</string>
+    <string name="widget_add_server">Thêm máy chủ trong Tender.</string>
+    <string name="widget_camera_description">Hình ảnh mới nhất của một camera.</string>
+    <string name="widget_cameras_description">Hình ảnh mới nhất từ các camera của bạn.</string>
+    <string name="widget_review_description">Các cảnh báo và phát hiện cần xem lại.</string>
+    <string name="widget_latest_alert_description">Cảnh báo gần đây nhất và những gì camera thấy.</string>
+    <string name="widget_choose_camera">Chọn camera</string>
+    <string name="widget_choose_cameras">Chọn tối đa 4 camera</string>
+    <string name="widget_choose_server">Chọn máy chủ</string>
+</resources>

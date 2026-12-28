@@ -32,6 +32,12 @@
             "state": "translated",
             "value": "Amazon"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amazon"
+          }
         }
       }
     },
@@ -62,6 +68,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An Post"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "An Post"
@@ -100,6 +112,12 @@
             "state": "translated",
             "value": "плач ребёнка"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiếng em bé khóc"
+          }
         }
       }
     },
@@ -133,6 +151,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "лай"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiếng chó sủa"
           }
         }
       }
@@ -168,6 +192,12 @@
             "state": "translated",
             "value": "велосипед"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe đạp"
+          }
         }
       }
     },
@@ -201,6 +231,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "птица"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chim"
           }
         }
       }
@@ -236,6 +272,12 @@
             "state": "translated",
             "value": "лодка"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thuyền"
+          }
         }
       }
     },
@@ -270,6 +312,12 @@
             "state": "translated",
             "value": "автобус"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe buýt"
+          }
         }
       }
     },
@@ -300,6 +348,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canada Post"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Canada Post"
@@ -338,6 +392,12 @@
             "state": "translated",
             "value": "автомобиль"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe ô tô"
+          }
         }
       }
     },
@@ -371,6 +431,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "кошка"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mèo"
           }
         }
       }
@@ -406,6 +472,12 @@
             "state": "translated",
             "value": "олень"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hươu"
+          }
         }
       }
     },
@@ -436,6 +508,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DHL"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "DHL"
@@ -474,6 +552,12 @@
             "state": "translated",
             "value": "собака"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chó"
+          }
         }
       }
     },
@@ -504,6 +588,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DPD"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "DPD"
@@ -542,6 +632,12 @@
             "state": "translated",
             "value": "лицо"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "mặt"
+          }
         }
       }
     },
@@ -572,6 +668,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FedEx"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "FedEx"
@@ -610,6 +712,12 @@
             "state": "translated",
             "value": "пожарная сигнализация"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiếng báo cháy"
+          }
         }
       }
     },
@@ -643,6 +751,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "лиса"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cáo"
           }
         }
       }
@@ -678,6 +792,12 @@
             "state": "translated",
             "value": "мусоровоз"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe chở rác"
+          }
         }
       }
     },
@@ -712,6 +832,12 @@
             "state": "translated",
             "value": "звон стекла"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiếng kính vỡ"
+          }
         }
       }
     },
@@ -742,6 +868,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GLS"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "GLS"
@@ -780,6 +912,12 @@
             "state": "translated",
             "value": "лошадь"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ngựa"
+          }
         }
       }
     },
@@ -813,6 +951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "номерной знак"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "biển số xe"
           }
         }
       }
@@ -848,6 +992,12 @@
             "state": "translated",
             "value": "мотоцикл"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe máy"
+          }
         }
       }
     },
@@ -878,6 +1028,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NZ Post"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "NZ Post"
@@ -916,6 +1072,12 @@
             "state": "translated",
             "value": "по требованию"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "theo yêu cầu"
+          }
         }
       }
     },
@@ -949,6 +1111,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "посылка"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gói hàng"
           }
         }
       }
@@ -984,6 +1152,12 @@
             "state": "translated",
             "value": "человек"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "người"
+          }
         }
       }
     },
@@ -1014,6 +1188,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PostNL"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "PostNL"
@@ -1052,6 +1232,12 @@
             "state": "translated",
             "value": "PostNord"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PostNord"
+          }
         }
       }
     },
@@ -1082,6 +1268,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purolator"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Purolator"
@@ -1120,6 +1312,12 @@
             "state": "translated",
             "value": "кролик"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thỏ"
+          }
         }
       }
     },
@@ -1150,6 +1348,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Royal Mail"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "Royal Mail"
@@ -1188,6 +1392,12 @@
             "state": "translated",
             "value": "скунс"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chồn hôi"
+          }
         }
       }
     },
@@ -1221,6 +1431,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "речь"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "giọng nói"
           }
         }
       }
@@ -1256,6 +1472,12 @@
             "state": "translated",
             "value": "белка"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sóc"
+          }
         }
       }
     },
@@ -1290,6 +1512,12 @@
             "state": "translated",
             "value": "грузовик"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "xe tải"
+          }
         }
       }
     },
@@ -1320,6 +1548,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UPS"
+          }
+        },
+        "vi": {
           "stringUnit": {
             "state": "translated",
             "value": "UPS"
@@ -1358,6 +1592,12 @@
             "state": "translated",
             "value": "USPS"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USPS"
+          }
         }
       }
     },
@@ -1392,6 +1632,12 @@
             "state": "translated",
             "value": "мусорное ведро"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thùng rác"
+          }
         }
       }
     },
@@ -1425,6 +1671,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "вопль"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tiếng la hét"
           }
         }
       }

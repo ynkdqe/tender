@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Playback (recordings of a camera) and Review's Motion view. -->
+<resources>
+    <string name="playback_events">Sự kiện</string>
+    <string name="playback_timeline">Thời gian</string>
+    <string name="playback_detail">Chi tiết</string>
+    <string name="playback_pick_date">Chọn ngày</string>
+    <string name="playback_pick_a_day">Chọn một ngày</string>
+    <string name="playback_previous_month">Tháng trước</string>
+    <string name="playback_next_month">Tháng sau</string>
+    <string name="playback_recordings">Bản ghi</string>
+    <string name="playback_alerts">Cảnh báo</string>
+    <string name="playback_detections">Phát hiện</string>
+    <string name="playback_a11y_recordings">có bản ghi</string>
+    <string name="playback_a11y_no_recordings">không có bản ghi</string>
+    <string name="playback_a11y_alerts">%1$d cảnh báo</string>
+    <string name="playback_a11y_detections">%1$d phát hiện</string>
+
+    <string name="playback_back_10">Lùi 10 giây</string>
+    <string name="playback_forward_10">Tới 10 giây</string>
+    <string name="playback_event_position">Vị trí trong sự kiện</string>
+    <string name="playback_event_position_value">%1$s / %2$s</string>
+    <string name="playback_play">Phát</string>
+    <string name="playback_pause">Tạm dừng</string>
+    <string name="playback_playing">Đang phát</string>
+    <string name="playback_speed">Tốc độ phát</string>
+    <string name="playback_mute">Tắt tiếng</string>
+    <string name="playback_unmute">Bật tiếng</string>
+    <string name="playback_fullscreen">Toàn màn hình</string>
+    <string name="playback_exit_fullscreen">Thoát toàn màn hình</string>
+    <string name="playback_zoom_in">Phóng to</string>
+    <string name="playback_zoom_out">Thu nhỏ</string>
+    <string name="playback_failed">Phát lại thất bại</string>
+    <string name="playback_no_recordings_for">Không có bản ghi cho %1$s</string>
+    <string name="playback_no_recording_now">Không có bản ghi vào thời điểm này</string>
+    <string name="playback_press_play_next">Nhấn phát để tiếp tục ở bản ghi kế tiếp</string>
+    <string name="playback_no_video">Không có video</string>
+    <string name="playback_no_preview">Không có bản xem trước</string>
+
+    <plurals name="playback_n_events">
+        <item quantity="other">%1$s · %2$d sự kiện</item>
+    </plurals>
+    <plurals name="playback_n_of_m_events">
+        <item quantity="other">%1$s · %2$d / %3$d sự kiện</item>
+    </plurals>
+    <string name="playback_no_events_day">Không có sự kiện nào trong ngày này.</string>
+    <string name="playback_unreachable">Không thể kết nối tới máy chủ.</string>
+    <string name="playback_no_events_filter">Không có sự kiện nào khớp với bộ lọc.</string>
+    <string name="playback_clear_filters">Xóa bộ lọc</string>
+    <string name="playback_alert">Cảnh báo</string>
+    <string name="playback_detection">Phát hiện</string>
+    <string name="playback_zone">Khu vực: %1$s</string>
+    <string name="playback_event">Sự kiện</string>
+    <string name="playback_event_at">%1$s lúc %2$s</string>
+    <plurals name="playback_objects">
+        <item quantity="other">%1$d đối tượng</item>
+    </plurals>
+
+    <string name="playback_filter_type">Loại</string>
+    <string name="playback_filter_labels">Nhãn</string>
+    <string name="playback_filter_zones">Khu vực</string>
+    <string name="playback_all_types">Tất cả loại</string>
+    <string name="playback_all_labels">Tất cả nhãn</string>
+    <string name="playback_all_zones">Tất cả khu vực</string>
+
+    <string name="playback_life_detected">Đã phát hiện %1$s</string>
+    <string name="playback_life_entered_zone">%1$s đã vào một khu vực</string>
+    <string name="playback_life_entered">%1$s đã vào %2$s</string>
+    <string name="playback_life_active">%1$s đã hoạt động</string>
+    <string name="playback_life_stationary">%1$s đã đứng yên</string>
+    <string name="playback_life_attribute">%1$s được nhận diện là %2$s</string>
+    <string name="playback_life_attribute_word">thuộc tính</string>
+    <string name="playback_life_gone">%1$s đã rời khung hình</string>
+    <string name="playback_life_heard">Đã nghe thấy %1$s</string>
+    <string name="playback_life_external">%1$s (bên ngoài)</string>
+
+    <string name="playback_save_video">Lưu video</string>
+    <string name="playback_export_ellipsis">Xuất…</string>
+    <string name="playback_save_picture_gallery">Lưu ảnh vào thư viện</string>
+    <string name="playback_saving_picture">Đang lưu ảnh…</string>
+    <string name="playback_from_playhead">Từ vị trí đang phát</string>
+    <string name="playback_to_gallery">Lưu vào thư viện</string>
+    <string name="playback_delete_title">Xóa mục xem lại này và các bản ghi của nó?</string>
+    <string name="playback_deleting">Đang xóa…</string>
+    <string name="playback_something_wrong">Đã xảy ra lỗi</string>
+    <string name="playback_preparing_video">Đang chuẩn bị video…</string>
+    <string name="playback_saving_clip">Đang lưu clip %1$s…</string>
+    <string name="playback_saved_to_gallery">Đã lưu vào thư viện</string>
+    <string name="playback_not_saved_gallery">Không thể lưu vào thư viện</string>
+    <string name="playback_saving_to_frigate">Đang lưu vào Frigate…</string>
+    <string name="playback_saved_to_frigate">Đã lưu vào các bản xuất của Frigate</string>
+    <string name="playback_some_saved">Đã lưu %1$d / %2$d; phần còn lại không có bản ghi</string>
+
+    <string name="playback_export_recordings">Xuất bản ghi</string>
+    <string name="playback_save_to_frigate">Lưu vào Frigate</string>
+    <string name="playback_export_n">Xuất %1$d</string>
+    <string name="playback_this_camera">Camera này</string>
+    <string name="playback_several_cameras">Nhiều camera</string>
+    <string name="playback_time_span">Khoảng thời gian</string>
+    <string name="playback_from">Từ</string>
+    <string name="playback_to">Đến</string>
+    <string name="playback_end_after_start">Thời điểm kết thúc phải sau thời điểm bắt đầu.</string>
+    <string name="playback_cameras">Camera</string>
+    <string name="playback_n_selected">Đã chọn %1$d / %2$d</string>
+    <string name="playback_cameras_footer">Các camera có đối tượng được theo dõi trong khoảng này được chọn trước.</string>
+    <plurals name="playback_tracked_objects">
+        <item quantity="other">%1$d đối tượng được theo dõi</item>
+    </plurals>
+    <string name="playback_name">Tên</string>
+    <string name="playback_optional_base_name">Tên gốc (không bắt buộc)</string>
+    <string name="playback_base_name_footer">Mỗi bản xuất được thêm tên camera ở phía sau.</string>
+    <string name="playback_case">Trường hợp</string>
+    <string name="playback_no_case">Không có trường hợp</string>
+    <string name="playback_new_case">Trường hợp mới</string>
+    <string name="playback_case_name">Tên trường hợp</string>
+    <string name="playback_case_footer">Trường hợp nhóm các bản xuất lại, như trong phần Xuất của Frigate.</string>
+    <string name="quality_auto">Tự động</string>
+    <string name="quality_original">Gốc</string>
+    <string name="quality_low">Thấp</string>
+    <string name="playback_quality">Chất lượng</string>
+    <string name="playback_quality_auto_detail">Gốc, chất lượng thấp khi kết nối chậm</string>
+    <string name="playback_low_quality_note">Đang phát chất lượng thấp (băng thông hạn chế)</string>
+    <string name="playback_no_audio">Không có âm thanh</string>
+    <string name="playback_audio">Âm thanh</string>
+    <string name="playback_audio_codec_rate">%1$s %2$s kHz</string>
+    <string name="playback_audio_rate">Âm thanh %1$s kHz</string>
+    <string name="playback_export_quality_auto">Dùng luồng chính và chuyển sang luồng phụ chất lượng thấp hơn khi không có luồng chính.</string>
+    <string name="playback_export_quality_main">Chỉ xuất luồng chính chất lượng gốc. Những khoảng thời gian không có luồng chính sẽ bị thiếu.</string>
+    <string name="playback_export_quality_sub">Chỉ xuất luồng phụ chất lượng thấp hơn. Những khoảng thời gian không có luồng phụ sẽ bị thiếu.</string>
+</resources>

@@ -104,6 +104,12 @@
               }
             }
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cảnh báo"
+          }
         }
       }
     },
@@ -131,6 +137,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Добавьте сервер в Tender."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm máy chủ trong Tender."
           }
         }
       }
@@ -160,6 +172,12 @@
             "state": "translated",
             "value": "Тревога"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cảnh báo"
+          }
         }
       }
     },
@@ -187,6 +205,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Тревоги"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cảnh báo"
           }
         }
       }
@@ -216,6 +240,12 @@
             "state": "translated",
             "value": "Тревоги и обнаружения, которые вы ещё не просмотрели."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các cảnh báo và phát hiện cần xem lại."
+          }
         }
       }
     },
@@ -243,6 +273,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Камера"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
           }
         }
       }
@@ -272,6 +308,12 @@
             "state": "translated",
             "value": "Камеры"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
         }
       }
     },
@@ -299,6 +341,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Обнаружения"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát hiện"
           }
         }
       }
@@ -328,6 +376,12 @@
             "state": "translated",
             "value": "Последняя тревога"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cảnh báo mới nhất"
+          }
         }
       }
     },
@@ -355,6 +409,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Нет тревог"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có cảnh báo"
           }
         }
       }
@@ -384,6 +444,12 @@
             "state": "translated",
             "value": "Недоступен"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không kết nối được"
+          }
         }
       }
     },
@@ -411,6 +477,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Открыть ${camera}"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở ${camera}"
           }
         }
       }
@@ -440,6 +512,12 @@
             "state": "translated",
             "value": "Откройте Tender, чтобы войти снова."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở Tender để đăng nhập lại."
+          }
         }
       }
     },
@@ -467,6 +545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Открыть камеру"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở camera"
           }
         }
       }
@@ -496,6 +580,12 @@
             "state": "translated",
             "value": "Открывает эфир камеры в Tender."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở chế độ xem trực tiếp của một camera trong Tender."
+          }
         }
       }
     },
@@ -523,6 +613,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Обзор"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem lại"
           }
         }
       }
@@ -552,6 +648,12 @@
             "state": "translated",
             "value": "Сервер"
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máy chủ"
+          }
         }
       }
     },
@@ -579,6 +681,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Последний снимок камеры."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hình ảnh mới nhất của một camera."
           }
         }
       }
@@ -608,6 +716,12 @@
             "state": "translated",
             "value": "Последние снимки ваших камер."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hình ảnh mới nhất từ các camera của bạn."
+          }
         }
       }
     },
@@ -635,6 +749,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Последняя тревога и что на ней обнаружено."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cảnh báo gần đây nhất và những gì camera thấy."
           }
         }
       }
@@ -664,6 +784,12 @@
             "state": "translated",
             "value": "Сервер, который показывает виджет."
           }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máy chủ cần hiển thị."
+          }
         }
       }
     },
@@ -691,6 +817,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Непросмотренные"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa xem xét"
           }
         }
       }

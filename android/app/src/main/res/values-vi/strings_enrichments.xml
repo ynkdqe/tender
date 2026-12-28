@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Enrichment settings: semantic search, face and plate recognition, audio transcription, birds. -->
+<resources>
+    <string name="enrich_unknown_footer">Khuôn mặt có điểm dưới ngưỡng không rõ sẽ vẫn là không rõ; từ ngưỡng nhận dạng trở lên sẽ được gắn tên người đó.</string>
+    <string name="enrich_language_footer">Mã ngôn ngữ như en hoặc nl, hoặc auto để mô hình tự nhận biết.</string>
+    <string name="enrich_format_footer">Biểu thức chính quy mà biển số phải khớp, ví dụ ^[A-Z]{2}-[0-9]{3}-[A-Z]$. Để trống: mọi biển số.</string>
+    <string name="enrich_any">Bất kỳ</string>
+    <string name="enrich_audio_transcription">Phiên âm</string>
+    <string name="enrich_birds_title">Phân loại chim</string>
+    <string name="enrich_birds">Chim</string>
+    <string name="enrich_blur_filter">Bộ lọc độ tin cậy theo độ mờ</string>
+    <string name="enrich_reindex_footer">Tạo lại dữ liệu tìm kiếm của tất cả đối tượng được theo dõi. Việc này chạy nền và có thể khiến bộ xử lý bận trong thời gian dài.</string>
+    <string name="enrich_detection_threshold">Ngưỡng phát hiện</string>
+    <string name="enrich_plate_thresholds_footer">Ngưỡng phát hiện: Frigate phải chắc đến mức nào rằng nó thấy biển số. Ngưỡng nhận dạng: phải chắc đến mức nào về nội dung trước khi thêm vào đối tượng.</string>
+    <string name="enrich_enhancement">Mức tăng cường</string>
+    <string name="enrich_semantic_intro">Tìm đối tượng được theo dõi trong Khám phá bằng cách mô tả hoặc bằng một hình ảnh trông giống.</string>
+    <string name="enrich_birds_intro">Frigate gọi tên loài của những con chim nó thấy. Mô hình phân loại của riêng bạn nằm trong Phân loại.</string>
+    <string name="enrich_face_intro">Frigate gắn tên cho những khuôn mặt nó biết từ thư viện khuôn mặt.</string>
+    <string name="enrich_lpr_intro">Frigate đọc biển số của những xe nó theo dõi và gắn tên cho các biển số đã biết.</string>
+    <string name="enrich_transcription_intro">Frigate chép lại lời nói mà tính năng phát hiện âm thanh nghe được; nội dung hiển thị cùng đối tượng trong Khám phá.</string>
+    <string name="enrich_match_distance_footer">Số ký tự được phép khác so với biển số đã biết.</string>
+    <string name="enrich_save_attempts_footer">Số lần thử gần đây mà thư viện khuôn mặt giữ lại.</string>
+    <string name="enrich_min_faces_footer">Số lần khuôn mặt một người phải được nhận dạng trước khi gắn tên.</string>
+    <string name="enrich_model_footer">Jina CLIP v2 chính xác hơn và hiểu nhiều ngôn ngữ hơn, nhưng cần nhiều bộ nhớ hơn. Nhà cung cấp GenAI có vai trò Nhúng cũng dùng được.</string>
+    <string name="enrich_debug_plates_footer">Giữ ảnh của mọi biển số Frigate đọc, để tìm hiểu vì sao một biển số bị bỏ sót.</string>
+    <string name="enrich_blur_footer">Giảm điểm của khuôn mặt bị mờ để tránh nhận nhầm.</string>
+    <string name="enrich_match_distance">Độ lệch cho phép</string>
+    <string name="enrich_min_plate_length">Độ dài biển số tối thiểu</string>
+    <string name="enrich_min_face_area">Diện tích khuôn mặt tối thiểu</string>
+    <string name="enrich_min_faces">Số khuôn mặt tối thiểu</string>
+    <string name="enrich_min_plate_area">Diện tích biển số tối thiểu</string>
+    <string name="enrich_model_size">Kích thước mô hình</string>
+    <string name="enrich_lpr_size_footer">Hầu hết máy chủ chạy tốt nhất với mô hình nhỏ.</string>
+    <string name="enrich_format">Regex định dạng biển số</string>
+    <string name="enrich_recognition">Nhận dạng</string>
+    <string name="enrich_recognition_threshold">Ngưỡng nhận dạng</string>
+    <string name="enrich_reindex">Lập lại chỉ mục</string>
+    <string name="enrich_reindex_confirm">Lập lại chỉ mục cho tất cả đối tượng được theo dõi?</string>
+    <string name="enrich_reindex_now">Lập lại chỉ mục ngay</string>
+    <string name="enrich_reindex_started">Đã bắt đầu lập lại chỉ mục. Bạn có thể theo dõi tiến độ trong Khám phá.</string>
+    <string name="enrich_save_attempts">Lưu các lần thử</string>
+    <string name="enrich_debug_plates">Lưu biển số để gỡ lỗi</string>
+    <string name="enrich_enhancement_footer">Làm nét biển số trước khi đọc. Các mức trên 5 chủ yếu giúp đọc biển số ban đêm.</string>
+    <string name="enrich_size_footer">Mô hình nhỏ chạy trên bộ xử lý; mô hình lớn thường cần card đồ họa.</string>
+    <string name="enrich_min_face_area_footer">Khuôn mặt nhỏ hơn sẽ không được nhận dạng; tính bằng điểm ảnh của độ phân giải phát hiện.</string>
+    <string name="enrich_gpu_footer">GPU chỉ hoạt động với card đồ họa NVIDIA.</string>
+    <string name="enrich_reindex_confirm_message">Việc này có thể mất nhiều thời gian và khiến bộ xử lý bận. Bạn có thể theo dõi tiến độ trong Khám phá.</string>
+    <string name="enrich_device">Thiết bị phiên âm</string>
+    <string name="enrich_language">Ngôn ngữ phiên âm</string>
+    <string name="enrich_whisper_footer">Whisper chạy trên máy chủ này; nhà cung cấp GenAI có vai trò Phiên âm cũng dùng được.</string>
+    <string name="enrich_unknown_threshold">Ngưỡng điểm không rõ</string>
+    <string name="enrich_small">Nhỏ</string>
+    <string name="enrich_large">Lớn</string>
+    <string name="enrich_transcription">Phiên âm</string>
+</resources>

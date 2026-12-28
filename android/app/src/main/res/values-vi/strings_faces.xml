@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings of the faces feature. -->
+<resources>
+    <string name="faces_unknown">Không rõ</string>
+    <string name="faces_select">Chọn</string>
+    <string name="faces_add_face">Thêm khuôn mặt</string>
+    <plurals name="faces_n_faces">
+        <item quantity="other">%1$d khuôn mặt</item>
+    </plurals>
+    <string name="faces_off">Nhận dạng khuôn mặt đang tắt trên các máy chủ của bạn.</string>
+    <string name="faces_recent">Nhận dạng gần đây</string>
+    <string name="faces_faces">Khuôn mặt</string>
+    <string name="faces_all">Tất cả</string>
+    <string name="faces_add_first">Bạn phải thêm ít nhất một khuôn mặt vào thư viện để tính năng nhận dạng khuôn mặt hoạt động.</string>
+    <string name="faces_no_faces">Không có khuôn mặt nào</string>
+    <string name="faces_upload_image">Tải lên hình ảnh</string>
+    <string name="faces_photo_library">Thư viện ảnh</string>
+    <string name="faces_files">Tệp</string>
+    <string name="faces_no_attempts">Không có lần nhận dạng khuôn mặt nào gần đây</string>
+    <string name="faces_no_recent_result">Không có hình ảnh gần đây nào có kết quả này.</string>
+    <string name="faces_name">Tên</string>
+    <string name="faces_rename_face">Đổi tên khuôn mặt</string>
+    <string name="faces_delete_name">Xóa %1$s?</string>
+    <string name="faces_delete_name_message">Thao tác này sẽ xóa vĩnh viễn tất cả khuôn mặt liên quan.</string>
+    <plurals name="faces_delete_n_faces_q">
+        <item quantity="other">Xóa %1$d khuôn mặt?</item>
+    </plurals>
+    <string name="faces_cannot_undo">Không thể hoàn tác thao tác này.</string>
+    <string name="faces_name_taken">Đã có khuôn mặt trùng tên này.</string>
+    <string name="faces_not_a_picture">Tệp này không phải là hình ảnh.</string>
+    <string name="faces_uploaded">Tải lên hình ảnh thành công.</string>
+    <string name="faces_trained">Huấn luyện khuôn mặt thành công.</string>
+    <string name="faces_reclassified">Phân loại lại khuôn mặt thành công.</string>
+    <string name="faces_tries_hint">Các lần thử của đối tượng này; những lần được đánh dấu sẽ được dùng.</string>
+    <string name="faces_not_recognized">Frigate không nhận ra khuôn mặt này.</string>
+    <string name="faces_frigate_thought">Frigate cho là: %1$s, %2$s</string>
+    <string name="faces_train_as">Huấn luyện khuôn mặt với tên:</string>
+    <string name="faces_reclassify_as">Phân loại lại khuôn mặt thành:</string>
+    <string name="faces_new_face">Khuôn mặt mới</string>
+    <string name="faces_reprocess">Xử lý lại khuôn mặt</string>
+    <plurals name="faces_delete_n_faces">
+        <item quantity="other">Xóa %1$d khuôn mặt</item>
+    </plurals>
+    <string name="faces_delete_face">Xóa khuôn mặt</string>
+</resources>

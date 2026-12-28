@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Review tab and review item (event) screen. -->
+<resources>
+    <string name="review_title">Xem lại</string>
+    <string name="review_mark_all_reviewed">Đánh dấu tất cả đã xem xét</string>
+    <string name="review_list">Danh sách</string>
+    <string name="review_alerts">Cảnh báo</string>
+    <string name="review_detections">Phát hiện</string>
+    <string name="review_motion">Chuyển động</string>
+    <string name="review_count_title">%1$s · %2$d</string>
+    <string name="review_cameras">Camera</string>
+    <plurals name="review_n_cameras">
+        <item quantity="other">%1$d camera</item>
+    </plurals>
+    <string name="review_all_cameras">Tất cả camera</string>
+    <string name="review_labels">Nhãn</string>
+    <string name="review_all_labels">Tất cả nhãn</string>
+    <string name="review_zones">Khu vực</string>
+    <string name="review_all_zones">Tất cả khu vực</string>
+    <string name="review_unreviewed">Chưa xem xét</string>
+    <string name="review_last_24_hours">24 giờ qua</string>
+    <string name="review_pick_date">Chọn ngày…</string>
+    <string name="review_no_servers_online">Không có máy chủ trực tuyến</string>
+    <string name="review_no_servers_online_message">Các mục xem lại sẽ hiện khi kết nối được với máy chủ.</string>
+    <string name="review_could_not_load">Không thể tải mục xem lại</string>
+    <string name="review_all_caught_up">Bạn đã xem hết</string>
+    <string name="review_nothing_here">Không có gì ở đây</string>
+    <string name="review_no_unreviewed_alerts">Không có cảnh báo nào chưa xem xét.</string>
+    <string name="review_no_unreviewed_detections">Không có phát hiện nào chưa xem xét.</string>
+    <string name="review_load_more">Tải thêm</string>
+    <string name="review_event_details">Chi tiết sự kiện</string>
+    <string name="review_mark_reviewed">Đánh dấu đã xem xét</string>
+    <string name="review_save_to_device">Lưu thành tệp…</string>
+    <string name="review_save_to_frigate">Lưu vào Frigate</string>
+    <string name="review_share">Chia sẻ</string>
+    <string name="review_select">Chọn</string>
+    <string name="review_select_all">Chọn tất cả</string>
+    <string name="review_end_selection">Xong</string>
+    <plurals name="review_n_selected">
+        <item quantity="other">Đã chọn %1$d</item>
+    </plurals>
+    <string name="review_delete_title">Xóa mục xem lại này và các bản ghi của nó?</string>
+    <plurals name="review_delete_selected_title">
+        <item quantity="other">Xóa %1$d mục xem lại này và các bản ghi của chúng?</item>
+    </plurals>
+    <string name="review_delete_message">%1$s lúc %2$s</string>
+    <string name="review_something_went_wrong">Đã xảy ra lỗi</string>
+    <string name="review_event">Sự kiện</string>
+    <string name="review_security_concern">Mối lo ngại về an ninh</string>
+    <string name="review_needs_review">Cần xem xét</string>
+    <string name="review_unreviewed_dot">Chưa xem xét</string>
+    <string name="review_live">TRỰC TIẾP</string>
+    <string name="review_preparing_clip">Đang chuẩn bị clip…</string>
+    <string name="review_saving_clip">Đang lưu clip %1$s…</string>
+    <string name="review_saved_file">Đã lưu</string>
+    <string name="review_deleting">Đang xóa…</string>
+    <string name="review_saving_to_frigate">Đang lưu vào Frigate…</string>
+    <string name="review_saved_to_frigate">Đã lưu vào các bản xuất của Frigate</string>
+    <string name="review_export_name">Tên</string>
+    <string name="review_export_name_label">%1$s · %2$s, %3$s</string>
+    <string name="review_export_name_plain">%1$s, %2$s</string>
+
+    <!-- Review item screen -->
+    <string name="review_alert">Cảnh báo</string>
+    <string name="review_detection">Phát hiện</string>
+    <string name="review_open_in_playback">Mở trong bản ghi</string>
+    <string name="review_share_clip">Chia sẻ clip</string>
+    <string name="review_reviewed">Đã xem xét</string>
+    <string name="review_save">Lưu</string>
+    <string name="review_delete">Xóa</string>
+    <string name="review_no_recording">Không có bản ghi cho sự kiện này</string>
+    <string name="review_time_in_progress">%1$s, %2$s, đang diễn ra</string>
+    <string name="review_time_range">%1$s, %2$s đến %3$s</string>
+    <string name="review_time_range_days">%1$s, %2$s đến %3$s %4$s</string>
+    <string name="review_tile_score">ĐIỂM</string>
+    <string name="review_tile_zones">KHU VỰC</string>
+    <string name="review_tile_plate">BIỂN SỐ</string>
+    <string name="review_tile_sub_label">NHÃN PHỤ</string>
+    <string name="review_tile_duration">THỜI LƯỢNG</string>
+    <string name="review_none">Không có</string>
+    <string name="review_ai_analysis">Phân tích AI</string>
+    <string name="review_ai_title">Tiêu đề</string>
+    <string name="review_ai_description">Mô tả</string>
+    <string name="review_ai_score">Điểm</string>
+    <string name="review_ai_concerns">Mối lo ngại</string>
+    <string name="review_objects">Đối tượng</string>
+    <string name="review_object_lifecycle">Vòng đời đối tượng</string>
+    <string name="review_show_snapshot">Hiện ảnh chụp nhanh</string>
+    <string name="review_play_from">Phát từ %1$s</string>
+    <string name="review_play">Phát</string>
+    <string name="review_full_screen">Toàn màn hình</string>
+    <string name="review_lc_detected">Đã phát hiện %1$s</string>
+    <string name="review_lc_entered_zone">%1$s đã vào một khu vực</string>
+    <string name="review_lc_entered">%1$s đã vào %2$s</string>
+    <string name="review_lc_active">%1$s đã hoạt động</string>
+    <string name="review_lc_stationary">%1$s đã đứng yên</string>
+    <string name="review_lc_attribute">%1$s được nhận diện là %2$s</string>
+    <string name="review_lc_gone">%1$s đã rời khung hình</string>
+    <string name="review_lc_heard">Đã nghe thấy %1$s</string>
+    <string name="review_lc_external">%1$s (bên ngoài)</string>
+    <string name="review_generate_description">Tạo mô tả</string>
+    <string name="review_generate_again">Tạo lại</string>
+    <string name="review_requesting_description">Đang yêu cầu mô tả…</string>
+    <string name="review_description_requested">Đã yêu cầu mô tả GenAI cho mục xem lại này.</string>
+    <string name="review_description_failed">Không thể yêu cầu mô tả: %1$s</string>
+</resources>

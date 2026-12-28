@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="roles_title">Vai trò</string>
+    <string name="roles_add">Thêm vai trò</string>
+    <string name="roles_intro">Vai trò người xem quyết định một người được xem những camera nào. Gán vai trò cho người dùng trong mục Người dùng.</string>
+    <string name="roles_none">Chưa có vai trò tùy chỉnh.</string>
+    <string name="roles_name_rule">Chỉ chữ cái, chữ số, dấu chấm và gạch dưới.</string>
+    <string name="roles_name_taken">Đã có vai trò trùng tên này.</string>
+    <string name="roles_new">Vai trò mới</string>
+    <string name="roles_name_placeholder">ví dụ: gia_dinh</string>
+    <string name="roles_cameras_footer">Người có vai trò này chỉ thấy những camera này. Chọn ít nhất một.</string>
+    <string name="roles_delete">Xóa vai trò</string>
+    <string name="roles_delete_message">Người dùng có vai trò này sẽ trở thành người xem và thấy mọi camera.</string>
+    <string name="triggers_title">Sự kiện kích hoạt</string>
+    <string name="triggers_add">Thêm sự kiện kích hoạt</string>
+    <string name="triggers_card_footer">Frigate sẽ hành động khi một đối tượng được theo dõi trông giống hình thu nhỏ đã chọn hoặc khớp với mô tả.</string>
+    <string name="triggers_intro">Frigate sẽ hành động khi một đối tượng được theo dõi trên %1$s trông giống hình thu nhỏ đã chọn hoặc khớp với mô tả.</string>
+    <string name="triggers_needs_search">Phải bật tìm kiếm ngữ nghĩa để dùng sự kiện kích hoạt.</string>
+    <string name="triggers_none">Camera này chưa có sự kiện kích hoạt.</string>
+    <string name="triggers_never">Không bao giờ</string>
+    <string name="triggers_last">Kích hoạt lần cuối: %1$s</string>
+    <string name="triggers_action_notification">Gửi thông báo</string>
+    <string name="triggers_action_sub_label">Thêm nhãn phụ</string>
+    <string name="triggers_action_attribute">Thêm thuộc tính</string>
+    <string name="triggers_name_short">Ít nhất 2 ký tự.</string>
+    <string name="triggers_name_taken">Camera này đã có sự kiện kích hoạt trùng tên.</string>
+    <string name="triggers_new">Sự kiện kích hoạt mới</string>
+    <string name="triggers_trigger">Sự kiện kích hoạt</string>
+    <string name="triggers_name_placeholder">ví dụ: Xe giao hàng</string>
+    <string name="triggers_content">Nội dung</string>
+    <string name="triggers_text_placeholder">ví dụ: một chiếc xe tải trắng trên lối vào</string>
+    <string name="triggers_thumbnail_footer">Frigate kích hoạt khi một đối tượng được theo dõi trông giống đối tượng này. Ở đây hiện 100 đối tượng mới nhất của camera; với đối tượng cũ hơn, hãy dùng Thêm sự kiện kích hoạt ở đối tượng đó trong Khám phá.</string>
+    <string name="triggers_text_footer">Frigate kích hoạt khi mô tả của một đối tượng được theo dõi giống với nội dung này.</string>
+    <string name="triggers_when_fires">Khi kích hoạt</string>
+    <string name="triggers_actions_footer">Ngưỡng cao hơn đòi hỏi độ khớp sát hơn. Frigate luôn gửi một thông điệp MQTT; nhãn phụ thêm tên sự kiện kích hoạt vào nhãn của đối tượng, thuộc tính lưu tên đó cùng đối tượng để tìm kiếm.</string>
+    <string name="triggers_delete">Xóa sự kiện kích hoạt</string>
+    <string name="triggers_chosen_object">Đối tượng đã chọn</string>
+    <string name="triggers_search_placeholder">Tìm theo đối tượng hoặc nhãn phụ</string>
+    <string name="triggers_no_objects">Camera này chưa có đối tượng được theo dõi.</string>
+    <string name="triggers_nothing_found">Không tìm thấy gì.</string>
+</resources>

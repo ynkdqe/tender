@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Birdseye, live playback, timestamp style and ONVIF settings. -->
+<resources>
+    <string name="cam_birdseye">Toàn cảnh</string>
+    <string name="cam_live_playback">Phát trực tiếp</string>
+    <string name="cam_timestamp_style">Kiểu dấu thời gian</string>
+    <string name="cam_activity">Hoạt động</string>
+    <string name="cam_activity_footer">Camera hiển thị trong Toàn cảnh khi có loại hoạt động đã chọn.</string>
+    <string name="cam_show_camera">Hiển thị camera</string>
+    <string name="cam_with_objects">Khi có đối tượng được theo dõi</string>
+    <string name="cam_with_motion">Khi có chuyển động</string>
+    <string name="cam_quality_footer">Chất lượng: 1 là tốt nhất, 31 là thấp nhất.</string>
+    <string name="cam_birdseye_intro">Một khung nhìn chung của tất cả camera, hiển thị những camera đang có hoạt động, trong giao diện web của Frigate và dưới dạng luồng.</string>
+    <string name="cam_hide_after">Ẩn sau khi không hoạt động</string>
+    <string name="cam_restream">Phát lại luồng qua RTSP</string>
+    <string name="cam_restream_footer">Biến Toàn cảnh thành luồng cho các ứng dụng khác; khi đó nó chạy liên tục.</string>
+    <string name="cam_width">Chiều rộng</string>
+    <string name="cam_height">Chiều cao</string>
+    <string name="cam_live_intro">Luồng jsmpeg của giao diện web Frigate, dùng khi camera không có luồng go2rtc.</string>
+    <string name="cam_height_footer">Chiều cao: tối đa bằng chiều cao phát hiện của camera.</string>
+    <string name="cam_timestamp_intro">Cách ngày giờ hiển thị trên các ảnh chụp nhanh có in ngày giờ.</string>
+    <string name="cam_color_footer">Mỗi màu từ 0 đến 255; cả ba ở mức 255 là màu trắng.</string>
+    <string name="cam_position">Vị trí</string>
+    <string name="cam_top_left">Góc trên trái</string>
+    <string name="cam_top_right">Góc trên phải</string>
+    <string name="cam_bottom_left">Góc dưới trái</string>
+    <string name="cam_bottom_right">Góc dưới phải</string>
+    <string name="cam_format">Định dạng</string>
+    <string name="cam_format_footer">Viết bằng mã strftime của Python. Để trống thì Frigate dùng định dạng riêng.</string>
+    <string name="cam_thickness">Độ dày</string>
+    <string name="cam_color">Màu</string>
+    <string name="cam_red">Đỏ</string>
+    <string name="cam_green">Lục</string>
+    <string name="cam_blue">Lam</string>
+    <string name="cam_onvif_intro">Kết nối ONVIF của camera, dùng để xoay, nghiêng, thu phóng và tự động theo dõi.</string>
+    <string name="cam_host">Máy chủ</string>
+    <string name="cam_host_placeholder">ví dụ: 192.168.1.10</string>
+    <string name="cam_port">Cổng</string>
+    <string name="cam_tls_insecure">Bỏ qua kiểm tra TLS</string>
+    <string name="cam_ignore_time">Bỏ qua chênh lệch thời gian</string>
+    <string name="cam_autotracking">Tự động theo dõi</string>
+    <string name="cam_autotracking_footer">Camera bám theo đối tượng được theo dõi và giữ nó ở giữa khung hình.</string>
+    <string name="cam_start_zones">Bắt đầu trong khu vực</string>
+    <string name="cam_start_zones_none">Tự động theo dõi cần một khu vực để bắt đầu: hãy thêm trong Khu vực và mặt nạ.</string>
+    <string name="cam_start_zones_footer">Việc bám theo bắt đầu khi đối tượng đi vào một trong các khu vực này.</string>
+    <string name="cam_absolute">Tuyệt đối</string>
+    <string name="cam_relative">Tương đối</string>
+    <string name="cam_zoom_footer">Thu phóng: tuyệt đối dùng được với hầu hết camera, tương đối thu phóng trong khi xoay và nghiêng.</string>
+    <string name="cam_zoom_factor">Hệ số thu phóng</string>
+    <string name="cam_zoom_factor_footer">Hệ số thu phóng: càng cao thì phóng càng gần, nhưng có thể mất dấu đối tượng.</string>
+    <string name="cam_return_preset">Trở về vị trí đặt sẵn</string>
+    <string name="cam_return_after">Trở về sau</string>
+    <string name="cam_calibrate">Hiệu chỉnh khi khởi động</string>
+    <string name="cam_calibrate_footer">Đo động cơ của camera khi Frigate khởi động để bám theo chính xác hơn.</string>
+</resources>
