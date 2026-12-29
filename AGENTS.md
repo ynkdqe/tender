@@ -259,6 +259,26 @@ Do not edit these by hand; change the script and run it.
   `node_modules`).
 - Notification sounds in both apps: `scripts/notification-sounds.py` (needs macOS and numpy).
 
+## Branches in this fork
+
+`upstream` is the original repo (`sweebee/tender`), `origin` is this fork.
+
+| Branch | For |
+| --- | --- |
+| `main` | An exact copy of `upstream/main`. Never commit or merge own work here |
+| `develop` | The fork's own version; it always builds, and APKs come from it |
+| `feature/<name>`, `fix/<name>` | One subject each, from `develop`, merged back into `develop` |
+
+- Check the current branch before you edit or commit. Do not work on `main`.
+- New upstream version: on `main`, `git pull --ff-only upstream main` and `git push origin main`; then
+  on `develop`, `git merge main`. If `--ff-only` fails, `main` has commits of its own: stop and say so.
+- After such a merge, translate the new strings into Vietnamese, then build and run the unit tests
+  before you push `develop`.
+- On `main`, never use a bare `git push`: it tracks `upstream`.
+- A change meant for the original repo gets its branch from `main`, without this fork's own files
+  (`AGENTS.md`, `GEMINI.md`, the changed `CLAUDE.md`).
+- Do not rewrite `develop` once it is pushed.
+
 ## Git, releases and secrets
 
 - **Commit messages** say in one plain sentence what changes for the user, with `iOS:` or `Android:`
