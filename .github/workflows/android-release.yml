@@ -1,9 +1,10 @@
 # This fork's own Android build: every push to develop tests the app, builds the signed release APK
 # and puts it on the fork's Releases page. Signed with the fork's key, not the Play Store's.
 #
-# Needs two repository secrets (Settings > Secrets and variables > Actions):
+# Needs three repository secrets (Settings > Secrets and variables > Actions):
 #   ANDROID_KEYSTORE_BASE64    the keystore, base64 encoded
 #   ANDROID_KEYSTORE_PASSWORD  its password
+#   GOOGLE_SERVICES_JSON       google-services.json of the Firebase project, for push notifications
 name: Android release
 
 on:
@@ -64,6 +65,16 @@ jobs:
           fi
           mkdir -p -m 700 ~/.android-keys
           printf '%s' "$KEYSTORE" | base64 -d > ~/.android-keys/tender-upload.jks
+      - name: Add the Firebase project
+        env:
+          FIREBASE: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          # Without it the app builds, but its push notifications silently stay off.
+          if ! printf '%s' "$FIREBASE" | jq -e '.client[].client_info.android_client_info | select(.package_name == "com.nda.fg")' > /dev/null; then
+            echo "::error::Add the secret GOOGLE_SERVICES_JSON, with the app com.nda.fg in it."
+            exit 1
+          fi
+          printf '%s' "$FIREBASE" > app/google-services.json
       - name: Build the release APK
         env:
           ORG_GRADLE_PROJECT_tenderUploadPassword: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
@@ -112,5 +123,5 @@ jobs:
             gh release upload "$NAME" "dist/$NAME.apk" --clobber
           else
             gh release create "$NAME" "dist/$NAME.apk" --target "$GITHUB_SHA" --title "$NAME" \
-              --generate-notes --notes "FG for Frigate: an unofficial Android app based on [Tender](https://github.com/sweebee/tender) (GPL-3.0), with Vietnamese, from commit $GITHUB_SHA. Not affiliated with the original app or with Frigate. No push notifications yet. Installs next to Tender; versions named tender-* are a separate app and can be uninstalled."
+              --generate-notes --notes "FG for Frigate: an unofficial Android app based on [Tender](https://github.com/sweebee/tender) (GPL-3.0), with Vietnamese, from commit $GITHUB_SHA. Not affiliated with the original app or with Frigate. Installs next to Tender; versions named tender-* are a separate app and can be uninstalled."
           fi

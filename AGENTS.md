@@ -283,6 +283,9 @@ Do not edit these by hand; change the script and run it.
   about line keeps the credit to Tender. Never change `applicationId`: that makes it another app.
   iOS keeps the name Tender and its bundle ID, as the fork does not build it.
 - Do not rewrite `develop` once it is pushed.
+- Push notifications use the fork's own Firebase project and its own relay (`relay/cloudflare`), not
+  the original author's: `PushManager.RELAY_URL` must stay the fork's address after a merge. CI reads
+  `google-services.json` from the secret `GOOGLE_SERVICES_JSON`.
 - Every push to `develop` publishes a signed release APK on the fork's Releases page, so push only what
   works. The key is `~/.android-keys/tender-upload.jks` on the owner's computer and the repository
   secrets `ANDROID_KEYSTORE_BASE64` and `ANDROID_KEYSTORE_PASSWORD`; never print or commit them, and
