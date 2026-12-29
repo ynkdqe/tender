@@ -67,7 +67,7 @@
     <string name="no_activity_today">Hôm nay không có hoạt động</string>
     <string name="today_failed">Không thể tải hoạt động hôm nay</string>
     <string name="microphone_not_available">Micrô không khả dụng</string>
-    <string name="microphone_not_available_info">Cho phép Tender dùng micrô trong cài đặt hệ thống để nói chuyện qua camera.</string>
+    <string name="microphone_not_available_info">Cho phép FG dùng micrô trong cài đặt hệ thống để nói chuyện qua camera.</string>
     <string name="recording_stopped">Đã dừng ghi hình</string>
     <string name="could_not_stop_recording">Không thể dừng ghi hình: %1$s</string>
     <string name="recording_started_snapshot_only">Đã bắt đầu ghi hình. Camera này không giữ bản ghi nên chỉ lưu một ảnh chụp nhanh.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Bật phát hiện</string>
     <string name="switch_recording_on">Bật ghi hình</string>
     <string name="local_network_off">Quyền truy cập mạng nội bộ đang tắt</string>
-    <string name="local_network_off_info">Không kết nối được tới %1$s trong mạng nhà bạn. Hãy cho phép Tender dùng Thiết bị ở gần trong Cài đặt.</string>
+    <string name="local_network_off_info">Không kết nối được tới %1$s trong mạng nhà bạn. Hãy cho phép FG dùng Thiết bị ở gần trong Cài đặt.</string>
     <string name="arrange">Sắp xếp</string>
     <string name="arrange_cameras">Sắp xếp camera</string>
     <string name="reset">Đặt lại</string>

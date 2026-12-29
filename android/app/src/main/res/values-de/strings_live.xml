@@ -67,7 +67,7 @@
     <string name="no_activity_today">Heute keine Aktivität</string>
     <string name="today_failed">Die heutige Aktivität konnte nicht geladen werden</string>
     <string name="microphone_not_available">Mikrofon nicht verfügbar</string>
-    <string name="microphone_not_available_info">Erlaube Tender in den Systemeinstellungen, das Mikrofon zu verwenden, um über die Kamera zu sprechen.</string>
+    <string name="microphone_not_available_info">Erlaube FG in den Systemeinstellungen, das Mikrofon zu verwenden, um über die Kamera zu sprechen.</string>
     <string name="recording_stopped">Aufnahme gestoppt</string>
     <string name="could_not_stop_recording">Die Aufnahme konnte nicht gestoppt werden: %1$s</string>
     <string name="recording_started_snapshot_only">Aufnahme gestartet. Diese Kamera behält keine Aufnahmen, daher wird nur ein Schnappschuss gespeichert.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Erkennung einschalten</string>
     <string name="switch_recording_on">Aufnahme einschalten</string>
     <string name="local_network_off">Zugriff aufs lokale Netzwerk ist aus</string>
-    <string name="local_network_off_info">Keine Verbindung zu %1$s in deinem Heimnetzwerk. Erlaube Tender „Geräte in der Nähe“ in den Einstellungen.</string>
+    <string name="local_network_off_info">Keine Verbindung zu %1$s in deinem Heimnetzwerk. Erlaube FG „Geräte in der Nähe“ in den Einstellungen.</string>
     <string name="arrange">Anordnen</string>
     <string name="arrange_cameras">Kameras anordnen</string>
     <string name="reset">Zurücksetzen</string>

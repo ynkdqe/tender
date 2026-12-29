@@ -11,7 +11,7 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "nl.wiebenieuwenhuis.tender"
+        applicationId = "com.nda.fg"
         minSdk = 28
         targetSdk = 37
         // Every commit on main counts up, so each upload has a higher version code.

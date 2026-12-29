@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Shared strings. Each feature keeps its own in strings_<feature>.xml. -->
 <resources>
-    <string name="app_name">Tender</string>
+    <string name="app_name">FG</string>
     <string name="more_than_hour">&gt; 1 giờ</string>
     <string name="today">Hôm nay</string>
     <string name="yesterday">Hôm qua</string>

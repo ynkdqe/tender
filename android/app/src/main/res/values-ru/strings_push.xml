@@ -3,7 +3,7 @@
     <!-- Push notifications through the Tender relay -->
     <string name="push_notifications">Пуш-уведомления</string>
     <string name="push_subtitle">Уведомления Frigate на этом устройстве</string>
-    <string name="push_intro">Frigate отправляет свои уведомления через ретранслятор Tender в Google, зашифровав их для этого устройства.</string>
+    <string name="push_intro">Frigate отправляет свои уведомления через ретранслятор FG в Google, зашифровав их для этого устройства.</string>
     <string name="push_unavailable">Пуш-уведомления недоступны в этой версии приложения.</string>
     <string name="push_servers">Серверы</string>
     <string name="push_sound">Звук</string>
@@ -16,7 +16,7 @@
     <string name="sound_siren">Сирена</string>
     <string name="sound_none">Без звука</string>
     <string name="push_server_offline">Сервер не в сети.</string>
-    <string name="push_denied">Уведомления для Tender выключены в системных настройках.</string>
+    <string name="push_denied">Уведомления для FG выключены в системных настройках.</string>
     <string name="push_no_token">Google не выдал этому устройству пуш-адрес. Для пуш-уведомлений нужны сервисы Google Play.</string>
     <string name="push_frigate_off">Сначала включите уведомления в настройках Frigate.</string>
     <string name="push_no_email">Frigate отправляет уведомления, только если в настройках уведомлений указан адрес электронной почты.</string>
@@ -24,10 +24,10 @@
     <string name="push_restart_note">После перезапуска Frigate отправляет уведомления на это устройство.</string>
     <string name="push_send_test">Отправить тестовое уведомление</string>
     <string name="push_notification_email">Электронная почта для уведомлений</string>
-    <string name="push_email_required">Frigate нужен адрес электронной почты, чтобы отправлять уведомления, но письма на него не приходят, поэтому его можно оставить. Tender сохраняет его только в настройках Frigate.</string>
-    <string name="push_also_turn_on">Tender также включает уведомления в Frigate — для всех камер.</string>
+    <string name="push_email_required">Frigate нужен адрес электронной почты, чтобы отправлять уведомления, но письма на него не приходят, поэтому его можно оставить. FG сохраняет его только в настройках Frigate.</string>
+    <string name="push_also_turn_on">FG также включает уведомления в Frigate — для всех камер.</string>
     <string name="push_turn_on_question">Включить уведомления в Frigate?</string>
-    <string name="push_turn_on_message">В Frigate уведомления выключены. Tender включит их для всех камер; для отдельной камеры их можно выключить в настройках сервера.</string>
+    <string name="push_turn_on_message">В Frigate уведомления выключены. FG включит их для всех камер; для отдельной камеры их можно выключить в настройках сервера.</string>
     <string name="push_turn_on">Включить</string>
     <string name="push_invalid_email">Введите корректный адрес электронной почты.</string>
     <string name="push_fallback">Новое уведомление от Frigate</string>
@@ -37,6 +37,6 @@
     <string name="push_paused_until">Уведомления приостановлены до %1$s</string>
     <string name="push_pause_failed">Не удалось приостановить уведомления: %1$s</string>
     <string name="push_reviewed_failed">Не удалось пометить как просмотренное: %1$s</string>
-    <string name="push_pause_no_server">Сервера больше нет в Tender.</string>
+    <string name="push_pause_no_server">Сервера больше нет в FG.</string>
     <string name="push_pause_no_answer">Frigate не подтвердил приостановку.</string>
 </resources>

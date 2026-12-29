@@ -10,7 +10,7 @@
     <string name="widget_alert">Alert</string>
     <string name="widget_unreviewed">Unreviewed</string>
     <string name="widget_no_alerts">No alerts</string>
-    <string name="widget_add_server">Add a server in Tender.</string>
+    <string name="widget_add_server">Add a server in FG.</string>
     <string name="widget_camera_description">The latest picture of a camera.</string>
     <string name="widget_cameras_description">The latest pictures of your cameras.</string>
     <string name="widget_review_description">Alerts and detections still to review.</string>

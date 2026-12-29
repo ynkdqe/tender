@@ -13,7 +13,7 @@
     <string name="appearance_system">Системная</string>
     <string name="appearance_light">Светлая</string>
     <string name="appearance_dark">Тёмная</string>
-    <string name="about_line">Tender for Frigate · подключается напрямую к вашим серверам Frigate NVR. Не связан с проектом Frigate.</string>
+    <string name="about_line">FG for Frigate · подключается напрямую к вашим серверам Frigate NVR. На основе Tender, автор Wiebe Nieuwenhuis (GPL-3.0). Не связано с проектом Frigate.</string>
     <string name="version_line">Версия %1$s (%2$d)</string>
     <string name="active_server">Активный сервер</string>
     <string name="settings_of">Настройки %1$s</string>
@@ -81,7 +81,7 @@
         <item quantity="many">с %1$d серверов в сети</item>
         <item quantity="other">с %1$d сервера в сети</item>
     </plurals>
-    <string name="local_network_needed">Tender нужен доступ к локальной сети, чтобы подключиться к %1$s. Разрешите Tender доступ к устройствам поблизости в настройках.</string>
+    <string name="local_network_needed">FG нужен доступ к локальной сети, чтобы подключиться к %1$s. Разрешите FG доступ к устройствам поблизости в настройках.</string>
     <string name="scan">Сканировать</string>
     <string name="scan_needs_local_network">Для поиска серверов нужен доступ к вашей локальной сети.</string>
     <string name="trust_certificate_title">Доверять этому сертификату?</string>
@@ -94,15 +94,15 @@
     <string name="save_anyway">Всё равно сохранить</string>
     <string name="trust_certificate_message">%1$s использует сертификат, которому это устройство не доверяет. Frigate создаёт его сам для порта 8971. Доверяйте, только если это ваш сервер.\n\nSHA-256: %2$s</string>
     <string name="app_lock">Блокировка приложения</string>
-    <string name="app_lock_subtitle">Отпечаток пальца, лицо или блокировка экрана при открытии Tender</string>
+    <string name="app_lock_subtitle">Отпечаток пальца, лицо или блокировка экрана при открытии FG</string>
     <string name="app_lock_unavailable">Настройте блокировку экрана на этом устройстве, чтобы использовать блокировку приложения.</string>
     <string name="app_lock_require">Запрашивать</string>
     <string name="lock_immediately">Сразу</string>
     <string name="lock_after_1_minute">Через 1 минуту</string>
     <string name="lock_after_15_minutes">Через 15 минут</string>
-    <string name="tender_is_locked">Tender заблокирован</string>
+    <string name="tender_is_locked">FG заблокирован</string>
     <string name="unlock">Разблокировать</string>
-    <string name="unlock_tender">Разблокировать Tender</string>
+    <string name="unlock_tender">Разблокировать FG</string>
     <string name="sign_in">Войти</string>
     <string name="signed_in">Вход выполнен</string>
     <string name="not_signed_in">Вход не выполнен</string>

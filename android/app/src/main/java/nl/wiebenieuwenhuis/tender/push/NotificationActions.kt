@@ -123,7 +123,7 @@ class NotificationActions : BroadcastReceiver() {
             val subs = PushStore.load()
             val sub = subs.firstOrNull { it.serverId == serverId }
             val group = serverId + (camera?.let { "/$it" } ?: "")
-            val title = if (camera != null) sub?.cameraNames?.get(camera) ?: Format.prettyName(camera) else sub?.serverName ?: "Tender"
+            val title = if (camera != null) sub?.cameraNames?.get(camera) ?: Format.prettyName(camera) else sub?.serverName ?: "FG"
             val notification = NotificationCompat.Builder(context, PushService.channel)
                 .setSmallIcon(R.drawable.ic_notification)
                 .setContentTitle(title)

@@ -10,7 +10,7 @@
     <string name="widget_alert">Тревога</string>
     <string name="widget_unreviewed">Непросмотренные</string>
     <string name="widget_no_alerts">Нет тревог</string>
-    <string name="widget_add_server">Добавьте сервер в Tender.</string>
+    <string name="widget_add_server">Добавьте сервер в FG.</string>
     <string name="widget_camera_description">Последний снимок камеры.</string>
     <string name="widget_cameras_description">Последние снимки ваших камер.</string>
     <string name="widget_review_description">Тревоги и обнаружения, которые вы ещё не просмотрели.</string>

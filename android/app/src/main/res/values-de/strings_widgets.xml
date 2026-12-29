@@ -10,7 +10,7 @@
     <string name="widget_alert">Alarm</string>
     <string name="widget_unreviewed">Ungeprüft</string>
     <string name="widget_no_alerts">Keine Alarme</string>
-    <string name="widget_add_server">Füge in Tender einen Server hinzu.</string>
+    <string name="widget_add_server">Füge in FG einen Server hinzu.</string>
     <string name="widget_camera_description">Das neueste Bild einer Kamera.</string>
     <string name="widget_cameras_description">Die neuesten Bilder deiner Kameras.</string>
     <string name="widget_review_description">Alarme und Erkennungen, die du noch überprüfen musst.</string>

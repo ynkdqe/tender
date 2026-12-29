@@ -67,7 +67,7 @@
     <string name="no_activity_today">Ma nem volt aktivitás</string>
     <string name="today_failed">Nem sikerült betölteni a mai aktivitást</string>
     <string name="microphone_not_available">A mikrofon nem érhető el</string>
-    <string name="microphone_not_available_info">A rendszerbeállításokban engedélyezd a Tender számára a mikrofont, hogy a kamerán keresztül beszélhess.</string>
+    <string name="microphone_not_available_info">A rendszerbeállításokban engedélyezd az FG számára a mikrofont, hogy a kamerán keresztül beszélhess.</string>
     <string name="recording_stopped">A rögzítés leállt</string>
     <string name="could_not_stop_recording">Nem sikerült leállítani a rögzítést: %1$s</string>
     <string name="recording_started_snapshot_only">A rögzítés elindult. Ez a kamera nem őriz meg felvételeket, ezért csak pillanatkép készül.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Észlelés bekapcsolása</string>
     <string name="switch_recording_on">Rögzítés bekapcsolása</string>
     <string name="local_network_off">A helyi hálózati hozzáférés ki van kapcsolva</string>
-    <string name="local_network_off_info">Nincs kapcsolat a(z) %1$s szerverrel az otthoni hálózaton. A Beállításokban engedélyezd a Tender számára a Közeli eszközök jogosultságot.</string>
+    <string name="local_network_off_info">Nincs kapcsolat a(z) %1$s szerverrel az otthoni hálózaton. A Beállításokban engedélyezd az FG számára a Közeli eszközök jogosultságot.</string>
     <string name="arrange">Elrendezés</string>
     <string name="arrange_cameras">Kamerák elrendezése</string>
     <string name="reset">Visszaállítás</string>

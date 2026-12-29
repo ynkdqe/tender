@@ -197,7 +197,7 @@ class ClipExporter {
                     val values = ContentValues().apply {
                         put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)
                         put(MediaStore.MediaColumns.MIME_TYPE, mime)
-                        put(MediaStore.MediaColumns.RELATIVE_PATH, "$folder/Tender")
+                        put(MediaStore.MediaColumns.RELATIVE_PATH, "$folder/FG")
                         put(MediaStore.MediaColumns.IS_PENDING, 1)
                     }
                     val collection = if (picture) MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
@@ -213,7 +213,7 @@ class ClipExporter {
                         throw e
                     }
                 } else {
-                    val dir = File(context.getExternalFilesDir(folder), "Tender").apply { mkdirs() }
+                    val dir = File(context.getExternalFilesDir(folder), "FG").apply { mkdirs() }
                     val dest = File(dir, file.name)
                     file.copyTo(dest, overwrite = true)
                     MediaScannerConnection.scanFile(context, arrayOf(dest.absolutePath), arrayOf(mime), null)

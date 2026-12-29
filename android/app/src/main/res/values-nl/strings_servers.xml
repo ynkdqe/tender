@@ -13,7 +13,7 @@
     <string name="appearance_system">Systeem</string>
     <string name="appearance_light">Licht</string>
     <string name="appearance_dark">Donker</string>
-    <string name="about_line">Tender for Frigate · verbindt rechtstreeks met je eigen Frigate NVR-servers. Geen onderdeel van het Frigate-project.</string>
+    <string name="about_line">FG for Frigate · verbindt rechtstreeks met je eigen Frigate NVR-servers. Gebaseerd op Tender van Wiebe Nieuwenhuis (GPL-3.0). Geen onderdeel van het Frigate-project.</string>
     <string name="version_line">Versie %1$s (%2$d)</string>
     <string name="active_server">Actieve server</string>
     <string name="settings_of">Instellingen van %1$s</string>
@@ -79,7 +79,7 @@
         <item quantity="one">van %1$d online server</item>
         <item quantity="other">van %1$d online servers</item>
     </plurals>
-    <string name="local_network_needed">Tender heeft toegang tot het lokale netwerk nodig om %1$s te bereiken. Sta Apparaten in de buurt toe voor Tender in Instellingen.</string>
+    <string name="local_network_needed">FG heeft toegang tot het lokale netwerk nodig om %1$s te bereiken. Sta Apparaten in de buurt toe voor FG in Instellingen.</string>
     <string name="scan">Zoeken</string>
     <string name="scan_needs_local_network">Zoeken naar servers heeft toegang tot je lokale netwerk nodig.</string>
     <string name="trust_certificate_title">Dit certificaat vertrouwen?</string>
@@ -92,15 +92,15 @@
     <string name="save_anyway">Toch bewaren</string>
     <string name="trust_certificate_message">%1$s gebruikt een certificaat dat dit apparaat niet vertrouwt. Frigate maakt er zelf een voor poort 8971. Vertrouw het alleen als dit je eigen server is.\n\nSHA-256: %2$s</string>
     <string name="app_lock">App-vergrendeling</string>
-    <string name="app_lock_subtitle">Vingerafdruk, gezicht of schermvergrendeling bij het openen van Tender</string>
+    <string name="app_lock_subtitle">Vingerafdruk, gezicht of schermvergrendeling bij het openen van FG</string>
     <string name="app_lock_unavailable">Stel een schermvergrendeling in op dit apparaat om de app-vergrendeling te gebruiken.</string>
     <string name="app_lock_require">Vragen</string>
     <string name="lock_immediately">Meteen</string>
     <string name="lock_after_1_minute">Na 1 minuut</string>
     <string name="lock_after_15_minutes">Na 15 minuten</string>
-    <string name="tender_is_locked">Tender is vergrendeld</string>
+    <string name="tender_is_locked">FG is vergrendeld</string>
     <string name="unlock">Ontgrendel</string>
-    <string name="unlock_tender">Ontgrendel Tender</string>
+    <string name="unlock_tender">Ontgrendel FG</string>
     <string name="sign_in">Inloggen</string>
     <string name="signed_in">Ingelogd</string>
     <string name="not_signed_in">Niet ingelogd</string>

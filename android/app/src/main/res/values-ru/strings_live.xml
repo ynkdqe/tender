@@ -67,7 +67,7 @@
     <string name="no_activity_today">Сегодня активности нет</string>
     <string name="today_failed">Не удалось загрузить активность за сегодня</string>
     <string name="microphone_not_available">Микрофон недоступен</string>
-    <string name="microphone_not_available_info">Разрешите Tender использовать микрофон в системных настройках, чтобы говорить через камеру.</string>
+    <string name="microphone_not_available_info">Разрешите FG использовать микрофон в системных настройках, чтобы говорить через камеру.</string>
     <string name="recording_stopped">Запись остановлена</string>
     <string name="could_not_stop_recording">Не удалось остановить запись: %1$s</string>
     <string name="recording_started_snapshot_only">Запись начата. Эта камера не хранит записи, поэтому сохраняется только снимок.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Включить детекцию</string>
     <string name="switch_recording_on">Включить запись</string>
     <string name="local_network_off">Доступ к локальной сети выключен</string>
-    <string name="local_network_off_info">Нет подключения к %1$s в домашней сети. Разрешите Tender доступ к устройствам поблизости в настройках.</string>
+    <string name="local_network_off_info">Нет подключения к %1$s в домашней сети. Разрешите FG доступ к устройствам поблизости в настройках.</string>
     <string name="arrange">Расстановка</string>
     <string name="arrange_cameras">Расставить камеры</string>
     <string name="reset">Сбросить</string>

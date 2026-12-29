@@ -67,7 +67,7 @@
     <string name="no_activity_today">No activity today</string>
     <string name="today_failed">Couldn\'t load today\'s activity</string>
     <string name="microphone_not_available">Microphone not available</string>
-    <string name="microphone_not_available_info">Allow Tender to use the microphone in the system settings to talk through the camera.</string>
+    <string name="microphone_not_available_info">Allow FG to use the microphone in the system settings to talk through the camera.</string>
     <string name="recording_stopped">Recording stopped</string>
     <string name="could_not_stop_recording">Could not stop the recording: %1$s</string>
     <string name="recording_started_snapshot_only">Recording started. This camera does not keep recordings, so only a snapshot is saved.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Switch detection on</string>
     <string name="switch_recording_on">Switch recording on</string>
     <string name="local_network_off">Local network access is off</string>
-    <string name="local_network_off_info">No connection to %1$s on your home network. Allow Nearby devices for Tender in Settings.</string>
+    <string name="local_network_off_info">No connection to %1$s on your home network. Allow Nearby devices for FG in Settings.</string>
     <string name="arrange">Arrange</string>
     <string name="arrange_cameras">Arrange cameras</string>
     <string name="reset">Reset</string>

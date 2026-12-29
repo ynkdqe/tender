@@ -80,7 +80,7 @@ jobs:
           "$tools/apksigner" verify --print-certs "$apk" | tee /tmp/certs
           grep -q "$CERT" /tmp/certs || { echo "::error::The APK is not signed with this fork's key."; exit 1; }
           version=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
-          name="tender-$version-$(git rev-list --count HEAD)"
+          name="fg-$version-$(git rev-list --count HEAD)"
           mkdir -p dist && cp "$apk" "dist/$name.apk"
           echo "name=$name" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
@@ -112,5 +112,5 @@ jobs:
             gh release upload "$NAME" "dist/$NAME.apk" --clobber
           else
             gh release create "$NAME" "dist/$NAME.apk" --target "$GITHUB_SHA" --title "$NAME" \
-              --generate-notes --notes "Unofficial build of [Tender for Frigate](https://github.com/sweebee/tender) with Vietnamese, from commit $GITHUB_SHA. Not affiliated with the original app or with Frigate. No push notifications. Uninstall the Play Store or debug version first: it is signed with another key."
+              --generate-notes --notes "FG for Frigate: an unofficial Android app based on [Tender](https://github.com/sweebee/tender) (GPL-3.0), with Vietnamese, from commit $GITHUB_SHA. Not affiliated with the original app or with Frigate. No push notifications yet. Installs next to Tender; versions named tender-* are a separate app and can be uninstalled."
           fi

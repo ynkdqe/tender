@@ -13,7 +13,7 @@
     <string name="appearance_system">System</string>
     <string name="appearance_light">Light</string>
     <string name="appearance_dark">Dark</string>
-    <string name="about_line">Tender for Frigate · connects directly to your Frigate NVR servers. Not affiliated with the Frigate project.</string>
+    <string name="about_line">FG for Frigate · connects directly to your Frigate NVR servers. Based on Tender by Wiebe Nieuwenhuis (GPL-3.0). Not affiliated with the Frigate project.</string>
     <string name="version_line">Version %1$s (%2$d)</string>
     <string name="active_server">Active server</string>
     <string name="settings_of">Settings of %1$s</string>
@@ -79,7 +79,7 @@
         <item quantity="one">from %1$d online server</item>
         <item quantity="other">from %1$d online servers</item>
     </plurals>
-    <string name="local_network_needed">Tender needs local network access to reach %1$s. Allow Nearby devices for Tender in Settings.</string>
+    <string name="local_network_needed">FG needs local network access to reach %1$s. Allow Nearby devices for FG in Settings.</string>
     <string name="scan">Scan</string>
     <string name="scan_needs_local_network">Looking for servers needs access to your local network.</string>
     <string name="trust_certificate_title">Trust this certificate?</string>
@@ -92,15 +92,15 @@
     <string name="save_anyway">Save anyway</string>
     <string name="trust_certificate_message">%1$s uses a certificate that this device does not trust. Frigate makes one itself for port 8971. Trust it only if this is your server.\n\nSHA-256: %2$s</string>
     <string name="app_lock">App lock</string>
-    <string name="app_lock_subtitle">Fingerprint, face or screen lock when opening Tender</string>
+    <string name="app_lock_subtitle">Fingerprint, face or screen lock when opening FG</string>
     <string name="app_lock_unavailable">Set a screen lock on this device to use the app lock.</string>
     <string name="app_lock_require">Require</string>
     <string name="lock_immediately">Immediately</string>
     <string name="lock_after_1_minute">After 1 minute</string>
     <string name="lock_after_15_minutes">After 15 minutes</string>
-    <string name="tender_is_locked">Tender is locked</string>
+    <string name="tender_is_locked">FG is locked</string>
     <string name="unlock">Unlock</string>
-    <string name="unlock_tender">Unlock Tender</string>
+    <string name="unlock_tender">Unlock FG</string>
     <string name="sign_in">Sign in</string>
     <string name="signed_in">Signed in</string>
     <string name="not_signed_in">Not signed in</string>

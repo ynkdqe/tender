@@ -13,7 +13,7 @@
     <string name="appearance_system">Rendszer</string>
     <string name="appearance_light">Világos</string>
     <string name="appearance_dark">Sötét</string>
-    <string name="about_line">Tender for Frigate · közvetlenül csatlakozik a Frigate NVR-szervereidhez. Nem kapcsolódik a Frigate projekthez.</string>
+    <string name="about_line">FG for Frigate · közvetlenül csatlakozik a Frigate NVR-szervereidhez. Wiebe Nieuwenhuis Tender alkalmazásán alapul (GPL-3.0). Nem kapcsolódik a Frigate projekthez.</string>
     <string name="version_line">Verzió: %1$s (%2$d)</string>
     <string name="active_server">Aktív szerver</string>
     <string name="settings_of">Beállítások: %1$s</string>
@@ -79,7 +79,7 @@
         <item quantity="one">%1$d elérhető szerverről</item>
         <item quantity="other">%1$d elérhető szerverről</item>
     </plurals>
-    <string name="local_network_needed">A Tendernek helyi hálózati hozzáférés kell a(z) %1$s eléréséhez. A Beállításokban engedélyezd a Tender számára a Közeli eszközök jogosultságot.</string>
+    <string name="local_network_needed">Az FG-nek helyi hálózati hozzáférés kell a(z) %1$s eléréséhez. A Beállításokban engedélyezd az FG számára a Közeli eszközök jogosultságot.</string>
     <string name="scan">Keresés</string>
     <string name="scan_needs_local_network">A szerverek kereséséhez hozzáférés kell a helyi hálózatodhoz.</string>
     <string name="trust_certificate_title">Megbízol ebben a tanúsítványban?</string>
@@ -92,15 +92,15 @@
     <string name="save_anyway">Mentés mindenképp</string>
     <string name="trust_certificate_message">%1$s olyan tanúsítványt használ, amelyben ez az eszköz nem bízik meg. A Frigate a 8971-es porthoz maga készít egyet. Csak akkor bízz meg benne, ha ez a te szervered.\n\nSHA-256: %2$s</string>
     <string name="app_lock">Alkalmazászár</string>
-    <string name="app_lock_subtitle">Ujjlenyomat, arc vagy képernyőzár a Tender megnyitásakor</string>
+    <string name="app_lock_subtitle">Ujjlenyomat, arc vagy képernyőzár az FG megnyitásakor</string>
     <string name="app_lock_unavailable">Állíts be képernyőzárat ezen az eszközön az alkalmazászár használatához.</string>
     <string name="app_lock_require">Kérés</string>
     <string name="lock_immediately">Azonnal</string>
     <string name="lock_after_1_minute">1 perc után</string>
     <string name="lock_after_15_minutes">15 perc után</string>
-    <string name="tender_is_locked">A Tender zárolva van</string>
+    <string name="tender_is_locked">Az FG zárolva van</string>
     <string name="unlock">Feloldás</string>
-    <string name="unlock_tender">Tender feloldása</string>
+    <string name="unlock_tender">FG feloldása</string>
     <string name="sign_in">Bejelentkezés</string>
     <string name="signed_in">Bejelentkezve</string>
     <string name="not_signed_in">Nincs bejelentkezve</string>

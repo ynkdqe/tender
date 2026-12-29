@@ -10,7 +10,7 @@
     <string name="widget_alert">Riasztás</string>
     <string name="widget_unreviewed">Nem áttekintett</string>
     <string name="widget_no_alerts">Nincsenek riasztások</string>
-    <string name="widget_add_server">Adj hozzá egy szervert a Tenderben.</string>
+    <string name="widget_add_server">Adj hozzá egy szervert az FG-ben.</string>
     <string name="widget_camera_description">Egy kamera legfrissebb képe.</string>
     <string name="widget_cameras_description">A kameráid legfrissebb képei.</string>
     <string name="widget_review_description">Riasztások és észlelések, amelyeket még át kell tekintened.</string>

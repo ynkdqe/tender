@@ -10,7 +10,7 @@
     <string name="widget_alert">Cảnh báo</string>
     <string name="widget_unreviewed">Chưa xem xét</string>
     <string name="widget_no_alerts">Không có cảnh báo</string>
-    <string name="widget_add_server">Thêm máy chủ trong Tender.</string>
+    <string name="widget_add_server">Thêm máy chủ trong FG.</string>
     <string name="widget_camera_description">Hình ảnh mới nhất của một camera.</string>
     <string name="widget_cameras_description">Hình ảnh mới nhất từ các camera của bạn.</string>
     <string name="widget_review_description">Các cảnh báo và phát hiện cần xem lại.</string>

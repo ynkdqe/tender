@@ -67,7 +67,7 @@
     <string name="no_activity_today">Vandaag geen activiteit</string>
     <string name="today_failed">Kon de activiteit van vandaag niet laden</string>
     <string name="microphone_not_available">Microfoon niet beschikbaar</string>
-    <string name="microphone_not_available_info">Sta Tender toe de microfoon te gebruiken in de systeeminstellingen om via de camera te praten.</string>
+    <string name="microphone_not_available_info">Sta FG toe de microfoon te gebruiken in de systeeminstellingen om via de camera te praten.</string>
     <string name="recording_stopped">Opname gestopt</string>
     <string name="could_not_stop_recording">Kon de opname niet stoppen: %1$s</string>
     <string name="recording_started_snapshot_only">Opname gestart. Deze camera bewaart geen opnames, dus alleen een foto wordt bewaard.</string>
@@ -115,7 +115,7 @@
     <string name="switch_detection_on">Detectie aanzetten</string>
     <string name="switch_recording_on">Opname aanzetten</string>
     <string name="local_network_off">Toegang tot het lokale netwerk staat uit</string>
-    <string name="local_network_off_info">Geen verbinding met %1$s op je thuisnetwerk. Sta Apparaten in de buurt toe voor Tender in Instellingen.</string>
+    <string name="local_network_off_info">Geen verbinding met %1$s op je thuisnetwerk. Sta Apparaten in de buurt toe voor FG in Instellingen.</string>
     <string name="arrange">Rangschik</string>
     <string name="arrange_cameras">Rangschik camera\'s</string>
     <string name="reset">Herstel</string>

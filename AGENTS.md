@@ -60,7 +60,7 @@ Tender is independent: never suggest that it is made or endorsed by the Frigate 
 ./gradlew :app:testDebugUnitTest    # all unit tests (JUnit 4, on the JVM)
 ./gradlew :app:testDebugUnitTest --tests "nl.wiebenieuwenhuis.tender.api.ServerAddressTest"
 ./gradlew :app:lintDebug            # fails on main already, see below
-adb shell am start -n nl.wiebenieuwenhuis.tender/.MainActivity
+adb shell am start -n com.nda.fg/nl.wiebenieuwenhuis.tender.MainActivity
 ```
 
 Needs JDK 17+ and Android SDK platform 37. If Gradle cannot find the SDK, set `ANDROID_HOME` or put
@@ -277,6 +277,11 @@ Do not edit these by hand; change the script and run it.
 - On `main`, never use a bare `git push`: it tracks `upstream`.
 - A change meant for the original repo gets its branch from `main`, without this fork's own files
   (`AGENTS.md`, `GEMINI.md`, the changed `CLAUDE.md`).
+- The fork's Android app is **FG**, `applicationId` `com.nda.fg`, so it installs next to Tender. The code
+  keeps the `nl.wiebenieuwenhuis.tender` namespace, for easy merges: do not rename packages or classes.
+  A string from upstream that says "Tender" for this app says "FG" here, in all six languages; the
+  about line keeps the credit to Tender. Never change `applicationId`: that makes it another app.
+  iOS keeps the name Tender and its bundle ID, as the fork does not build it.
 - Do not rewrite `develop` once it is pushed.
 - Every push to `develop` publishes a signed release APK on the fork's Releases page, so push only what
   works. The key is `~/.android-keys/tender-upload.jks` on the owner's computer and the repository

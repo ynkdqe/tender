@@ -13,7 +13,7 @@
     <string name="appearance_system">System</string>
     <string name="appearance_light">Hell</string>
     <string name="appearance_dark">Dunkel</string>
-    <string name="about_line">Tender for Frigate · verbindet sich direkt mit deinen Frigate-NVR-Servern. Kein Teil des Frigate-Projekts.</string>
+    <string name="about_line">FG for Frigate · verbindet sich direkt mit deinen Frigate-NVR-Servern. Basiert auf Tender von Wiebe Nieuwenhuis (GPL-3.0). Kein Teil des Frigate-Projekts.</string>
     <string name="version_line">Version %1$s (%2$d)</string>
     <string name="active_server">Aktiver Server</string>
     <string name="settings_of">Einstellungen von %1$s</string>
@@ -79,7 +79,7 @@
         <item quantity="one">von %1$d Server online</item>
         <item quantity="other">von %1$d Servern online</item>
     </plurals>
-    <string name="local_network_needed">Tender braucht Zugriff aufs lokale Netzwerk, um %1$s zu erreichen. Erlaube Tender „Geräte in der Nähe“ in den Einstellungen.</string>
+    <string name="local_network_needed">FG braucht Zugriff aufs lokale Netzwerk, um %1$s zu erreichen. Erlaube FG „Geräte in der Nähe“ in den Einstellungen.</string>
     <string name="scan">Suchen</string>
     <string name="scan_needs_local_network">Die Suche nach Servern braucht Zugriff auf dein lokales Netzwerk.</string>
     <string name="trust_certificate_title">Diesem Zertifikat vertrauen?</string>
@@ -92,15 +92,15 @@
     <string name="save_anyway">Trotzdem speichern</string>
     <string name="trust_certificate_message">%1$s verwendet ein Zertifikat, dem dieses Gerät nicht vertraut. Frigate erstellt selbst eins für Port 8971. Vertraue ihm nur, wenn das dein Server ist.\n\nSHA-256: %2$s</string>
     <string name="app_lock">App-Sperre</string>
-    <string name="app_lock_subtitle">Fingerabdruck, Gesicht oder Displaysperre beim Öffnen von Tender</string>
+    <string name="app_lock_subtitle">Fingerabdruck, Gesicht oder Displaysperre beim Öffnen von FG</string>
     <string name="app_lock_unavailable">Richte auf diesem Gerät eine Displaysperre ein, um die App-Sperre zu nutzen.</string>
     <string name="app_lock_require">Anfordern</string>
     <string name="lock_immediately">Sofort</string>
     <string name="lock_after_1_minute">Nach 1 Minute</string>
     <string name="lock_after_15_minutes">Nach 15 Minuten</string>
-    <string name="tender_is_locked">Tender ist gesperrt</string>
+    <string name="tender_is_locked">FG ist gesperrt</string>
     <string name="unlock">Entsperren</string>
-    <string name="unlock_tender">Tender entsperren</string>
+    <string name="unlock_tender">FG entsperren</string>
     <string name="sign_in">Anmelden</string>
     <string name="signed_in">Angemeldet</string>
     <string name="not_signed_in">Nicht angemeldet</string>

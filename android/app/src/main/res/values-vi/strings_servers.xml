@@ -13,7 +13,7 @@
     <string name="appearance_system">Hệ thống</string>
     <string name="appearance_light">Sáng</string>
     <string name="appearance_dark">Tối</string>
-    <string name="about_line">Tender for Frigate · kết nối trực tiếp tới các máy chủ Frigate NVR của bạn. Không liên kết với dự án Frigate.</string>
+    <string name="about_line">FG for Frigate · kết nối trực tiếp tới các máy chủ Frigate NVR của bạn. Dựa trên Tender của Wiebe Nieuwenhuis (GPL-3.0). Không liên kết với dự án Frigate.</string>
     <string name="version_line">Phiên bản %1$s (%2$d)</string>
     <string name="active_server">Máy chủ đang dùng</string>
     <string name="settings_of">Cài đặt của %1$s</string>
@@ -78,7 +78,7 @@
     <plurals name="from_n_online_servers">
         <item quantity="other">từ %1$d máy chủ trực tuyến</item>
     </plurals>
-    <string name="local_network_needed">Tender cần quyền truy cập mạng nội bộ để kết nối tới %1$s. Hãy cho phép Tender dùng Thiết bị ở gần trong Cài đặt.</string>
+    <string name="local_network_needed">FG cần quyền truy cập mạng nội bộ để kết nối tới %1$s. Hãy cho phép FG dùng Thiết bị ở gần trong Cài đặt.</string>
     <string name="scan">Quét</string>
     <string name="scan_needs_local_network">Việc tìm máy chủ cần quyền truy cập mạng nội bộ của bạn.</string>
     <string name="trust_certificate_title">Tin cậy chứng chỉ này?</string>
@@ -91,15 +91,15 @@
     <string name="save_anyway">Vẫn lưu</string>
     <string name="trust_certificate_message">%1$s dùng chứng chỉ mà thiết bị này không tin cậy. Frigate tự tạo một chứng chỉ cho cổng 8971. Chỉ tin cậy nếu đây là máy chủ của bạn.\n\nSHA-256: %2$s</string>
     <string name="app_lock">Khóa ứng dụng</string>
-    <string name="app_lock_subtitle">Vân tay, khuôn mặt hoặc khóa màn hình khi mở Tender</string>
+    <string name="app_lock_subtitle">Vân tay, khuôn mặt hoặc khóa màn hình khi mở FG</string>
     <string name="app_lock_unavailable">Hãy đặt khóa màn hình trên thiết bị này để dùng khóa ứng dụng.</string>
     <string name="app_lock_require">Yêu cầu</string>
     <string name="lock_immediately">Ngay lập tức</string>
     <string name="lock_after_1_minute">Sau 1 phút</string>
     <string name="lock_after_15_minutes">Sau 15 phút</string>
-    <string name="tender_is_locked">Tender đang khóa</string>
+    <string name="tender_is_locked">FG đang khóa</string>
     <string name="unlock">Mở khóa</string>
-    <string name="unlock_tender">Mở khóa Tender</string>
+    <string name="unlock_tender">Mở khóa FG</string>
     <string name="sign_in">Đăng nhập</string>
     <string name="signed_in">Đã đăng nhập</string>
     <string name="not_signed_in">Chưa đăng nhập</string>

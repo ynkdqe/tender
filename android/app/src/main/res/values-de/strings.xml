@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Tender</string>
+    <string name="app_name">FG</string>
     <string name="more_than_hour">&gt; 1 Std.</string>
     <string name="today">Heute</string>
     <string name="yesterday">Gestern</string>

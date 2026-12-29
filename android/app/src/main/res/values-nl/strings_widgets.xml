@@ -10,7 +10,7 @@
     <string name="widget_alert">Melding</string>
     <string name="widget_unreviewed">Niet beoordeeld</string>
     <string name="widget_no_alerts">Geen meldingen</string>
-    <string name="widget_add_server">Voeg een server toe in Tender.</string>
+    <string name="widget_add_server">Voeg een server toe in FG.</string>
     <string name="widget_camera_description">De nieuwste foto van een camera.</string>
     <string name="widget_cameras_description">De nieuwste foto\'s van je camera\'s.</string>
     <string name="widget_review_description">Meldingen en detecties die je nog moet beoordelen.</string>
