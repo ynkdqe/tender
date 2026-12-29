@@ -1,0 +1,116 @@
+# This fork's own Android build: every push to develop tests the app, builds the signed release APK
+# and puts it on the fork's Releases page. Signed with the fork's key, not the Play Store's.
+#
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   ANDROID_KEYSTORE_BASE64    the keystore, base64 encoded
+#   ANDROID_KEYSTORE_PASSWORD  its password
+name: Android release
+
+on:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-release
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+      - run: ./gradlew :app:testDebugUnitTest --console=plain
+
+  build:
+    # A run started by hand on another branch must not make a release.
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    outputs:
+      name: ${{ steps.apk.outputs.name }}
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the version code is the commit count
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+      - name: Put the signing key where the build looks for it
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ] || [ -z "$PASSWORD" ]; then
+            echo "::error::Add the secrets ANDROID_KEYSTORE_BASE64 and ANDROID_KEYSTORE_PASSWORD first."
+            exit 1
+          fi
+          mkdir -p -m 700 ~/.android-keys
+          printf '%s' "$KEYSTORE" | base64 -d > ~/.android-keys/tender-upload.jks
+      - name: Build the release APK
+        env:
+          ORG_GRADLE_PROJECT_tenderUploadPassword: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        # No configuration cache: it would write the password to disk.
+        run: ./gradlew :app:assembleRelease --no-configuration-cache --console=plain
+      - name: Check the signature and name the APK
+        id: apk
+        env:
+          # The fork's certificate (public). Another key would make phones refuse the update.
+          CERT: 52edd794637914680780ccd7e997963251160fa762ff7e358f049093cd04e6ac
+        run: |
+          apk=app/build/outputs/apk/release/app-release.apk
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/apksigner" verify --print-certs "$apk" | tee /tmp/certs
+          grep -q "$CERT" /tmp/certs || { echo "::error::The APK is not signed with this fork's key."; exit 1; }
+          version=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          name="tender-$version-$(git rev-list --count HEAD)"
+          mkdir -p dist && cp "$apk" "dist/$name.apk"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: apk
+          path: android/dist/*.apk
+          if-no-files-found: error
+      - name: Remove the signing key
+        if: always()
+        run: rm -rf ~/.android-keys
+
+  release:
+    needs: [test, build]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      NAME: ${{ needs.build.outputs.name }}
+      RUN_ID: ${{ github.run_id }}
+    steps:
+      - run: gh run download "$RUN_ID" --name apk --dir dist
+      - name: Publish on the Releases page
+        run: |
+          # Run again for the same commit: replace the APK instead of failing.
+          if gh release view "$NAME" >/dev/null 2>&1; then
+            gh release upload "$NAME" "dist/$NAME.apk" --clobber
+          else
+            gh release create "$NAME" "dist/$NAME.apk" --target "$GITHUB_SHA" --title "$NAME" \
+              --generate-notes --notes "Unofficial build of [Tender for Frigate](https://github.com/sweebee/tender) with Vietnamese, from commit $GITHUB_SHA. Not affiliated with the original app or with Frigate. No push notifications. Uninstall the Play Store or debug version first: it is signed with another key."
+          fi

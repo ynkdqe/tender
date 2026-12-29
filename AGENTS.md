@@ -93,8 +93,8 @@ npx wrangler dev                                     # Worker on http://localhos
 node test/contract.test.mjs http://localhost:8787    # HTTP contract; also runs against server.mjs
 ```
 
-There is no CI for the apps: the only workflow publishes `site/` when `main` changes. What you do
-not build and test yourself, nobody does.
+In this fork `.github/workflows/android-release.yml` tests the Android app on every push to `develop`.
+Nothing checks the iOS app, and the original repo has no CI for the apps: build and test yourself.
 
 ### Testing by hand
 
@@ -278,6 +278,10 @@ Do not edit these by hand; change the script and run it.
 - A change meant for the original repo gets its branch from `main`, without this fork's own files
   (`AGENTS.md`, `GEMINI.md`, the changed `CLAUDE.md`).
 - Do not rewrite `develop` once it is pushed.
+- Every push to `develop` publishes a signed release APK on the fork's Releases page, so push only what
+  works. The key is `~/.android-keys/tender-upload.jks` on the owner's computer and the repository
+  secrets `ANDROID_KEYSTORE_BASE64` and `ANDROID_KEYSTORE_PASSWORD`; never print or commit them, and
+  never make a new key: phones refuse an update signed with another one.
 
 ## Git, releases and secrets
 
