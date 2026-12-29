@@ -51,8 +51,8 @@ object PushManager {
      *  (the VAPID contact) and never mails it; example.com is reserved, so the address belongs to no one. */
     const val DEFAULT_EMAIL = "tender@example.com"
 
-    /** The Tender relay (relay/ in this repo), hosted for every user of the app. */
-    const val RELAY_URL = "https://tender.wiebenieuwenhuis.nl"
+    /** This fork's own relay (relay/cloudflare): the original app's sends for another Firebase project. */
+    const val RELAY_URL = "https://tender-relay.nda-fg.workers.dev"
 
     val subscriptions = mutableStateListOf<PushSubscription>()
     /** Servers waiting for the relay or Frigate. */
