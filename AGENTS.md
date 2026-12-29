@@ -282,6 +282,8 @@ Do not edit these by hand; change the script and run it.
   A string from upstream that says "Tender" for this app says "FG" here, in all six languages; the
   about line keeps the credit to Tender. Never change `applicationId`: that makes it another app.
   iOS keeps the name Tender and its bundle ID, as the fork does not build it.
+- FG's icon comes from `design/icon-fg/`: the launcher icon is a vector (`drawable/ic_launcher_foreground.xml`),
+  the app lock icon and the TV banner are PNGs. Keep them when upstream changes its own icon.
 - Do not rewrite `develop` once it is pushed.
 - Push notifications use the fork's own Firebase project and its own relay (`relay/cloudflare`), not
   the original author's: `PushManager.RELAY_URL` must stay the fork's address after a merge. CI reads
